@@ -1,6 +1,6 @@
 ## Frontend week 1
 
-#### Progressive enhancement
+### Progressive enhancement
 progressive enhancement betekent dat jij een soort basis maakt van wat mensen moeten kunnen doen met jouw site. Dat moet dan mogelijk zijn met alleen HTML. Daarna maak je dat mooi met CSS en meer advanced dingen maak je dan met JS
 
 Als je HTML, CSS en JS zou zien als een taart komt dat er dus zo uit te zien.
@@ -105,7 +105,7 @@ Dit logt Daan
 
 omdat normale object values op je computer worden opgelsagen als de paden naar waar de value staat moet je om het op te kunnen sturen die objecten omzetten naar JSON. Dit doe je met JSON.stringify en weer terug doe je dat met JSON.parse(string)
 
-#### hoofdstuk 13 Javascript and the browser
+### hoofdstuk 13 Javascript and the browser
 
 Het web is niet door een bedrijf gemaakt. Het is altijd een ding geweest waar heel veel mensen dingen aan kunnen toevoegen. Dit zorgt voor heel veel inconsistency. 
 Wat je naar andere stuurt zijn gewoon bits. Hier kan je niks mee als je geen network protocol hebt. Dit is iets dat eigenlijk zegt deze strain van bits betekent dit en die andere betekent dat. De meest populaire hiervan is Hypertext Transfer Protocol (HTTP). Dit zorgt ervoor dat de bits in de goede volgorde naar de goede plek gaan.  
@@ -125,7 +125,7 @@ HTTPS betekent dat de server beveiligd is.
 
 Een programma moet je zien alsof het in een leuke box zit waar het fijn in zit en daarin alles kan doen. Maar om die box zitten wel enorme muren om te zorgen dat de site niet iets kan doen op jouw computer of een virus kan installeren. Soms zit er dan wel een gat in die muur waar hackers gebruik van maken om bij data te komen. Die wordt dan snel dichtgemetseld tot de volgende weer wordt gevonden.
 
-#### hoofdstuk 14 The Document Object Model
+### hoofdstuk 14 The Document Object Model
 
 Je HTML structuur wordt een Tree genoemd. Elk HTML element is dan een Node. Van nodes zijn 3 soorten:
 Application, dit zijn de nodes met child elements erin.
