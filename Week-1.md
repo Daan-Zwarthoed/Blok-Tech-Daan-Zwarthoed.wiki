@@ -148,7 +148,7 @@ HTTPS betekent dat de server beveiligd is.
 
 Een programma moet je zien alsof het in een leuke box zit waar het fijn in zit en daarin alles kan doen. Maar om die box zitten wel enorme muren om te zorgen dat de site niet iets kan doen op jouw computer of een virus kan installeren. Soms zit er dan wel een gat in die muur waar hackers gebruik van maken om bij data te komen. Die wordt dan snel dichtgemetseld tot de volgende weer wordt gevonden.
 
-#### hoofdstuk 13 The Document Object Model
+#### hoofdstuk 14 The Document Object Model
 
 Je HTML structuur wordt een Tree genoemd. Elk HTML element is dan een Node. Van nodes zijn 3 soorten:
 Application, dit zijn de nodes met child elements erin.
