@@ -1,6 +1,5 @@
-# Week 1
-## Project
-### Week 1 werkzaamheden
+## Project week 1
+### Werkzaamheden
 Voor tech heb ik in week 1 deze repo gemaakt. 5 job stories gemaakt, een requirement list en een LoFi wireframe gemaakt. Daarnaast heb ik ook nog geoefend met de terminal.
 
 ### Job stories
