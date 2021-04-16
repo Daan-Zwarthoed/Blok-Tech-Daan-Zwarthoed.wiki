@@ -1,4 +1,4 @@
-## Frontend
+## Frontend week 1
 
 #### Progressive enhancement
 progressive enhancement betekent dat jij een soort basis maakt van wat mensen moeten kunnen doen met jouw site. Dat moet dan mogelijk zijn met alleen HTML. Daarna maak je dat mooi met CSS en meer advanced dingen maak je dan met JS
