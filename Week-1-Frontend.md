@@ -3,7 +3,7 @@
 ### Progressive enhancement
 progressive enhancement betekent dat jij een soort basis maakt van wat mensen moeten kunnen doen met jouw site. Dat moet dan mogelijk zijn met alleen HTML. Daarna maak je dat mooi met CSS en meer advanced dingen maak je dan met JS
 
-![Progressive enhancement cake ](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.shopify.com%2Fpartners%2Fblog%2Fwhat-is-progressive-enhancement-and-why-should-you-care&psig=AOvVaw0GtXuFQyhrQNbuuJcP-lS7&ust=1618664782321000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCICgza7qgvACFQAAAAAdAAAAABAD)
+![Progressive enhancement cake ](https://cdn.shopify.com/s/files/1/0533/2089/files/partners_blog_progressive_enhancement_hero_e1db29d2-6a0e-4df9-8ed9-5888d27940e0.gif?v=1487161323)
 
 Als je HTML, CSS en JS zou zien als een taart komt dat er dus zo uit te zien. Links is dan HTML, midden CSS en rechts de JS
 
