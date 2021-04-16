@@ -26,3 +26,4 @@ Het lijkt mij interessant om te proberen een goeie vragenlijst te maken aangezie
 Mijn doelgroep tijdens project Tech zijn gamers die teammates zoeken om samen mee te gamen
 
 ### Schets wireframe
+![Simple wireframe](https://docs.google.com/drawings/d/18Ou4i_VU3TsueKPbvh_1yUV_05RuLNTDNFssJvV_eQI)
