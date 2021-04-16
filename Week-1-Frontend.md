@@ -25,7 +25,7 @@ dit wordt toegepast als display:flex niet supported is
 dit wordt toegepast als display:flex of display:-moz- flex supported is
 }
 
-#### hoofdstuk 4 Data Structures Objects and arrays
+### hoofdstuk 4 Data Structures Objects and arrays
 Wanneer je een property van een object wil krijgen kan je object.x of object[x] gebruiken. Bij de object.x is de x de letterlijke naam van de property die je wilt accessen. bij object[x] kan x responsive zijn. Dus x kan een variabele zijn waarbij je de property die je aanroept steeds aanpast. Met nummers kan je ook niet de punt notatie gebruiken. Daarom wordt object[x] met nummers als index gebruikt.
 
 Als je op een property een function can callen zoals toUpperCase() dan heet die functie een method.
