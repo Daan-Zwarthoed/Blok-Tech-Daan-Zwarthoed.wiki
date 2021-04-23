@@ -1,3 +1,3 @@
 ## markdown sammenvatting
 
-** met tekst in het midden maakt schuingedrukt. ** ** met tekst in het midden maakt bold
+** of __ met tekst in het midden maakt schuingedrukt. ** ** met tekst in het midden maakt bold
