@@ -1,1 +1,1 @@
-Templating
+Ik gebruik de templating engine pug. Ik heb hiervoor gekozen omdat veel van mijn klasgenoten deze ook kozen dus ik daardoor een beetje hetzelfde systeem gebruikte als de rest. Daarnaast is het ook best handig hoe ze in pug HTML schrijven aangezien je geen closing tags gebruikt dus daardoor kan je veel sneller je HTML typen.
