@@ -24,6 +24,7 @@
 ## Front-end samenvattingen
 * [Progressive Enhancment](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progressiveenhancment)
 * [H4: Data Structures Objects and arrays](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H4:-Data-Structures-Objects-and-arrays)
+* [H5: Higher order functions](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H5:-Higher-order-functions)
 * [H13: Javascript and the browser](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H13:-Javascript-and-the-browser)
 * [H14: The Document Object Model](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H14:-The-Document-Object-Model)
 * [H15: Handeling events](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H15:-Handeling-events)
