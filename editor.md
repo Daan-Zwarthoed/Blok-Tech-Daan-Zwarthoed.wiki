@@ -1,1 +1,2 @@
-Editor
+## Text editor
+Ik gebruik de text editor Visual Studio Code aangezien dit een van de meest gebruikte text editors is en ook een hele fijne is. Het heeft hele fijne features zoals veel extensions, git zit erin verwerkt en het is makkelijk om er de terminal in te gebruiken aangezien hij automatisch de goeie map voor je opent.
