@@ -1,1 +1,2 @@
-[Requirments](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/requirments)
+
+1. [Requirments](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/requirments)
