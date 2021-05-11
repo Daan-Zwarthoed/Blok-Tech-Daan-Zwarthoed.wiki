@@ -1,1 +1,2 @@
-Linters
+## Linter
+Ik gebruik ESlint. Dit is de meest standaard en meest gebruikte linter en hier heb ik ook tijdens mijn stage altijd mee gewerkt. Dus voor dit project blijf ik hier gewoon bij aangezien er eigenlijk geen reden is om hier vanaf te switchen voor mij.
