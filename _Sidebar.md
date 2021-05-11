@@ -22,6 +22,7 @@
 * [Components](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/component)
 
 ## Front-end samenvattingen
+* [Progressive Enhancment](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progressiveenhancment)
 
 
 ## Meta
