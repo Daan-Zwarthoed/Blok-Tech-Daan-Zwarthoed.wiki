@@ -1,1 +1,2 @@
-Concept
+## Mijn concept
+Mijn idee is om een matching app te maken voor gamers. Zij kunnen hierop filteren op verschillende games rank in die game en de mode die ze spelen. Om zo goeie teammates te vinden om mee te spelen.
