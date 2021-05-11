@@ -1,7 +1,7 @@
 ## Concept
 1. [Concept](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/concept)
 2. [Job stories](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/story)
-3. [Requirments]([Concept](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/requirments)
+3. [Requirments](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/requirments)
 4. [Interface](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/interface)
 5. [Design](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/design)
 
