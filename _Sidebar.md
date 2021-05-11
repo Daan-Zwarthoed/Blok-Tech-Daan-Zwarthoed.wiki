@@ -21,6 +21,9 @@
 * [Javascript concepts](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/concepts)
 * [Components](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/component)
 
+## Front-end samenvattingen
+
+
 ## Meta
 * [Feedback](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/feedback)
 * [Progress](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progress)
