@@ -1,5 +1,8 @@
+### Welke?
+Ik gebruik de templating engine pug. Dit is een templating engine waarin je geen closing tags gebruikt voor het schrijven van je HTML.
+
 ### Waarom?
-Ik gebruik de templating engine pug. Ik heb hiervoor gekozen omdat veel van mijn klasgenoten deze ook kozen dus ik daardoor hetzelfde systeem gebruikte als de rest. Daarnaast is het ook best handig hoe ze in pug HTML schrijven aangezien je geen closing tags gebruikt dus daardoor kan je veel sneller je HTML typen.
+Ik heb hiervoor gekozen omdat veel van mijn klasgenoten deze ook kozen dus ik daardoor hetzelfde systeem gebruikte als de rest. Daarnaast vond ik dit ook een fijne optie aangezien geen closing tags schrijven het html schrijven erg sneller maakt en het over het algemeen redelijk makkelijk te begrijpen was.
 
 ### Nadelen?
 Het niet gebruiken van closing tags is iets waar je wel even aan moet wennen en kan soms best irritant zijn. <br> 
