@@ -25,6 +25,11 @@
 * [Progressive Enhancment Betekenis](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progressiveenhancment)
 * [Progressive Enhancment in mijn project](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progressive-enhancment-in-my-project)
 
+## Scope, Context, Hoisting and Closure
+* [Scope](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Scope)
+* [Context](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Context)
+* [Hoisting](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Hoisting)
+* [Closure](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Closure)
 
 ## Samenvattingen
 * [H4: Data Structures Objects and arrays](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H4:-Data-Structures-Objects-and-arrays)
@@ -33,7 +38,6 @@
 * [H14: The Document Object Model](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H14:-The-Document-Object-Model)
 * [H15: Handeling events](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H15:-Handeling-events)
 * [H18: HTTP and forms](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H18:-HTTP-and-forms)
-* [Scope, Context, Hoisting and Closure](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Scope-Context-Hoisting-Closure)
 * [Markdown](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/markdown-sammenvatting)
 
 
