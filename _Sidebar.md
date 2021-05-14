@@ -33,6 +33,7 @@
 * [H14: The Document Object Model](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H14:-The-Document-Object-Model)
 * [H15: Handeling events](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H15:-Handeling-events)
 * [H18: HTTP and forms](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H18:-HTTP-and-forms)
+* [Scope, Context, Hoisting and Closure](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Scope-Context-Hoisting-Closure)
 * [Markdown](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/markdown-sammenvatting)
 
 
