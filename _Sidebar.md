@@ -21,8 +21,12 @@
 * [Javascript concepts](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/concepts)
 * [Components](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/component)
 
+## Progressive Enhancment
+* [Progressive Enhancment Betekenis](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progressiveenhancment)
+* [Progressive Enhancment in mijn project](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progressive-enhancment-in-my-project)
+
+
 ## Front-end samenvattingen
-* [Progressive Enhancment](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progressiveenhancment)
 * [H4: Data Structures Objects and arrays](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H4:-Data-Structures-Objects-and-arrays)
 * [H5: Higher order functions](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H5:-Higher-order-functions)
 * [H13: Javascript and the browser](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H13:-Javascript-and-the-browser)
