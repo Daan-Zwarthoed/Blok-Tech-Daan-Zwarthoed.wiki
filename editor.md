@@ -1,2 +1,6 @@
 ## Text editor
-Ik gebruik de text editor Visual Studio Code aangezien dit een van de meest gebruikte text editors is en ook een hele fijne is. Het heeft hele fijne features zoals veel extensions, git zit erin verwerkt en het is makkelijk om er de terminal in te gebruiken aangezien hij automatisch de goeie map voor je opent.
+Ik gebruik de text editor Visual Studio Code aangezien dit basically industry standard is. Bijna idereen gebruikt Visual Studio Code en voor goede redenen: 
+1. Het heeft veel en goed ondersteunde extensions
+1. De layout over het algemeen is erg makkelijk en werkt fijn
+1. Git zit erin verwerkt met makkelijk je changes kunnen vergelijken
+1. Het is makkelijk om er de terminal in te gebruiken aangezien hij automatisch de goeie map voor je opent en je hebt je terminal en code naast elkaar.
