@@ -3,5 +3,3 @@ Context is iets dat helpt met het narrowen van zoekresultaten. Een voorbeeld hie
 
 ### Context in mijn code
 Wat ik heb uitgewerkt is het filteren dus de filters die de gebruiker meegeeft is dus de context. Bij mij zijn die filters allemaal optional context, want ik kan zonder filters nog steeds simpelweg alle gebruikers laten zien. 
-
-https://stackoverflow.com/questions/6145091/the-term-context-in-programming
