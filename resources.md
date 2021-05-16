@@ -1,4 +1,4 @@
-##Resources
+## Resources
 
 Busbee, K. L. (2018, 15 december). Scope – Programming Fundamentals. Geraadpleegd van https://press.rebus.community/programmingfundamentals/chapter/scope/
 
