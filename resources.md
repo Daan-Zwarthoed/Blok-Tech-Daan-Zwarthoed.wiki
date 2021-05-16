@@ -14,6 +14,8 @@ MongoDB. (2021). MongoDB. Geraadpleegd van https://www.mongodb.com/
 
 Pug. (2021). Geraadpleegd van https://pugjs.org/api/getting-started.html
 
+Sass: Syntactically Awesome Style Sheets. (2021). Geraadpleegd van https://sass-lang.com/
+
 The term “Context” in programming? (2011, 26 mei). Geraadpleegd van https://stackoverflow.com/questions/6145091/the-term-context-in-programming
 
 Tse, T. (2017, 15 februari). What is Progressive Enhancement and Why Should You Care? Geraadpleegd van https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
