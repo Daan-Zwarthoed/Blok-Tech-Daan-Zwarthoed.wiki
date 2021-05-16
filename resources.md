@@ -16,6 +16,8 @@ Pug. (2021). Geraadpleegd van https://pugjs.org/api/getting-started.html
 
 Sass: Syntactically Awesome Style Sheets. (2021). Geraadpleegd van https://sass-lang.com/
 
+Scribbr. (2021, 20 april). Scribbr APA Generator - Genereer gratis bronnen in APA-stijl. Geraadpleegd van https://www.scribbr.nl/bronnengenerator/apa/
+
 The term “Context” in programming? (2011, 26 mei). Geraadpleegd van https://stackoverflow.com/questions/6145091/the-term-context-in-programming
 
 Tse, T. (2017, 15 februari). What is Progressive Enhancement and Why Should You Care? Geraadpleegd van https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
