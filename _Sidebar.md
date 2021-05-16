@@ -11,7 +11,7 @@
 * [Command Line](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/cli)
 * [Coding standards](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/standards)
 * [Linters](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/linters)
-* [Build Tools](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/build)
+* [Build Tool](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/build)
 * [Deployment](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/deployment)
 
 ## Server-side
