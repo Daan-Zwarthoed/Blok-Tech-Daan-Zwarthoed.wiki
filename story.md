@@ -6,5 +6,6 @@
 5. Wanneer ik met iemand gespeeld heb, Wil ik een review kunnen achterlaten over diegene, Zodat ik van andere een idee heb of deze persoon mij bijvoorbeeld gaat proberen te scammen.
 
 ## Gekozen job story
-3. Wanneer ik de vragenlijst over de game heb ingevuld, Wil ik matchen met mensen die een vergelijkbaar niveau en playstyle hebben, Zodat ik hetzelfde (niveau) speel.
-Het lijkt mij interessant om te proberen een goeie vragenlijst te maken aangezien dit iets is wat ik nog heel vaak in mijn leven moet gaan doen.
+2. Wanneer een game en rank kies om op te filteren, Wil ik andere zien die aan die filters voldoen, Zodat ik soortgelijke mensen krijg.
+
+Ik vind deze job story interessant omdat filteren iets is dat je vaak moet doen en ook erg belangrijk is voor later. Daarnaast is het een groot gedeelte van de app die ook erg belangrijk is.
