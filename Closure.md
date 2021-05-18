@@ -32,3 +32,5 @@ console.log(add5(2));  // 7<br>
 console.log(add10(2)); // 12<br>
 
 Dit is voor mijn project te advanced om nodig te hebben dus dit gebruik ik daarom ook niet
+
+[H4: Data Structures Objects and arrays](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H4:-Data-Structures-Objects-and-arrays)
