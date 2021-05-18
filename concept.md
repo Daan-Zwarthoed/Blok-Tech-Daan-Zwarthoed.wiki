@@ -4,4 +4,4 @@ Mijn concept is een matching app voor gamers. Zij kunnen hierin dan een profiel 
 ### Wat werk ik hiervan uit?
 Ik ga hier het filteren van uitwerken. Ik wil de gebruiker kunnen laten filteren op casual of ranked, verschillende modes en als de gebruiker rankt speelt. Welke rank hij dan wilt spelen.
 
-[Concept](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/concept)
+[Job stories](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/story)
