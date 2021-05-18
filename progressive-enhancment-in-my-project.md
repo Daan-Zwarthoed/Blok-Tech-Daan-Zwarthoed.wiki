@@ -8,7 +8,8 @@ Alleen HTML zie je links. Je kan nog steeds het belangrijkste in de site doen. H
 Dit is gewoon de site. De CSS maakt het mooier en overzichtelijker wat er van je verwacht wordt.
 
 ### Met JS
-Javascript doet maar 2 dingen in mijn site. Het eerste wat het doet is de nog geen filter fixed maken aan de onderkant van de pagina als je scrolled en je geen filters hebt.
-Ten tweede maakt het de filter op rank verplicht aangezien die niet verplicht hoeft te zijn als je alleen casual doet wilt.
+Javascript doet maar 2 dingen in mijn site:<br>
+Het eerste wat het doet is de nog geen filter fixed maken aan de onderkant van de pagina als je scrolled en je geen filters hebt.<br>
+Ten tweede maakt het de filter op rank verplicht als je ranked als voorkeur aan hebt staan. Die wil je namelijk niet verplicht maken als je alleen casual wilt spelen.
 
 [Scope](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Scope)
