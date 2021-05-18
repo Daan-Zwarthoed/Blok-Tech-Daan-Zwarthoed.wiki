@@ -25,3 +25,5 @@ Tse, T. (2017, 15 februari). What is Progressive Enhancement and Why Should You 
 Wakio, M. (2021, 25 april). Understanding Hoisting in JavaScript. Geraadpleegd van https://www.digitalocean.com/community/tutorials/understanding-hoisting-in-javascript#:%7E:text=Hoisting%20is%20a%20JavaScript%20mechanism,scope%20is%20global%20or%20local.
 
 Wes Bos. (2016, 4 maart). Mastering Markdown — Series Trailer [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=Je5w18nn-e8&list=PLu8EoSxDXHP7v7K5nZSMo9XWidbJ_Bns3
+
+[Concept](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/concept)
