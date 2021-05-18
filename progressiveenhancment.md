@@ -20,3 +20,5 @@ dit wordt toegepast als display:flex niet supported is
 @supports (display: flex) or (display:-moz- flex){
 dit wordt toegepast als display:flex of display:-moz- flex supported is
 }
+
+[Progressive Enhancment in mijn project](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progressive-enhancment-in-my-project)
