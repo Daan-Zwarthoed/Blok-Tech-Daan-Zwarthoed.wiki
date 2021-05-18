@@ -12,3 +12,4 @@ Pushen doe ik met Github Desktop. Dit doe ik gewoon zodra ik iets gecommit heb.
 ### Conclusie
 Voor het individuele gedeelte houd ik het pushen naar github erg simpel aangezien ik nog niet met andere mensen werk. Zodra ik in een groep werk ga ik gebruik maken van branches en pull request enzovoort.
 
+[Text Editor](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/editor)
