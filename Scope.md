@@ -7,6 +7,8 @@ function logNaam(){<br>
 }<br>
 logNaam();<br>
 
+I-I
+
 function defineNaam(){<br>
 &nbsp;&nbsp;var naam = "Daan"';<br>
 }<br>
