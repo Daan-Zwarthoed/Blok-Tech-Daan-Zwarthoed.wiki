@@ -17,5 +17,7 @@ function reduce(array, combine, start) {
   return current;
 }
 
+[H13: Javascript and the browser](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H13:-Javascript-and-the-browser)
+
 console.log(reduce([1, 2, 3, 4], (a, b) => a + b, 0));
 // → 10
