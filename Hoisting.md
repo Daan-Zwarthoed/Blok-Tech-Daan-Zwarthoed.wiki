@@ -21,3 +21,5 @@ console.log(naam);<br>
 naam = "Daan";
 
 Met let, const en functions werkt dit niet zo, zij lezen het gewoon zoals het bovenste voorbeeld. Dit is nog een reden waarom ik in mijn project let en const gebruik om te voorkomen dat ik perongeluk iets hoist en er wel voor zorg dat ik gewoon eerst mijn variable aanmaak voordat ik ze gebruik.
+
+[Closure](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Closure)
