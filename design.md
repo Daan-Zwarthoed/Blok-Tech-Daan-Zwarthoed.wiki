@@ -4,6 +4,9 @@
 ![#f78080](https://www.colorhexa.com/f78080.png)<br>
 #f78080 voor header en footer. 
 
+![#f8f7ff](https://www.colorhexa.com/f8f7ff.png)
+#f8f7ff voor de achtergrond
+
 ![#FFD8BE](https://www.colorhexa.com/ffd8be.png)<br>
 #FFD8BE voor active buttons of de active footer. 
 
