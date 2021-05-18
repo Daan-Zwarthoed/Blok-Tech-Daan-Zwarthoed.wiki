@@ -1,5 +1,6 @@
 ## Mijn concept
-Mijn concept is een matching app voor gamers. Ik ga mijn app vergelijkbaar maken met dingen als bumble. Waarbij je 3 kopjes hebt:<br>
+Mijn concept is een matching app voor gamers. Ik ga mijn app vergelijkbaar maken met dingen als bumble. Waarbij je 3 kopjes hebt:
+
 Profiel<br>
 Hierin kan je je eigen profiel aanmaken en daardoor zichtbaar zijn voor andere en je filters instellen om zelf te kiezen wat voor mensen jij mee wilt gamen en welke game.
 
