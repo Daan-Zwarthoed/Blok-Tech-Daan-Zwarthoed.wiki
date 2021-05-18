@@ -1,5 +1,25 @@
 ## Database
 
-Ik gebruik MongoDB voor mijn database. Dit is de database die werdt aangeraden door school dus hier ben ik niet vanaf gegaan.
+In mijn database ga ik 2 dingen opslaan. De filter van een gebruiker en gebruikers zelf. Dit is hoe dat er ongeveer uit gaat zien:
+
+Filter:
+{<br>
+id: String, <br>
+game: String, <br>
+rankedOfCasual: String || Array || undefined, <br>
+rank: number || undefined, <br>
+mode: String || Array || undefined, <br>
+}
+
+User:
+{<br>
+id: String, <br>
+name: String, <br>
+game: String, <br>
+rankedOfCasual: String || Array || undefined, <br>
+rank: number || undefined, <br>
+mode: String || Array || undefined, <br>
+}
+
 
 [Progressive Enhancment Betekenis](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progressiveenhancment)
