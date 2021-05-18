@@ -3,7 +3,7 @@
 Voor mijn project gebruik ik mijn command line voor een hoop dingen. Hieronder een lijst met de dingen waar ik de command line voor gebruik:
 * Opstarten van een localhost en die openen in de browser
    * build : node serverStart.js && nodemon server.js
-* De Sass mijn scss naar css laten veranderen
+* Mijn scss naar css laten veranderen
    * startSass : sass --no-source-map --watch views/index.scss:static/public/index.css
 * Dingen pushen naar mijn heroku app
    * git push heroku main
