@@ -8,4 +8,6 @@ Ik heb voor deze deliverable een keer feedback gehad op 17-05-2021 van Zain. Zij
 1. Meer foto's in de wiki
 1. Linters uitgebreider beschrijven
 
+Deze feedback heb ik allemaal verwerkt en zitten nu in de wike en het project zelf
+
 [Progress](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progress)
