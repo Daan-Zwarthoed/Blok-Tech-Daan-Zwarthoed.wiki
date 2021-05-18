@@ -22,7 +22,7 @@ function makeFunc1() {<br>
 }<br>
 makeFunc1();
 
-Deze 2 functie's doen hetzelfde alleen bij de eerste krijg je de inner functie eerst in een variable. Dit is een refrence naar de omgeving waar de functie inzat. myFunc staat dus los van de functie displayname nu. Dus als je nu wat eraan zou meesturen verandert dat de functie niet meer. Een voorbeeld hiervan is:<br>
+Deze 2 functie's doen hetzelfde alleen bij de eerste krijg je de inner functie eerst in een variable. Die variable is een refrence naar de omgeving waar de functie inzat. myFunc staat dus los van de functie displayname nu. Dus ik kan myFunc nu nog aanpassen met andere parameters. Een voorbeeld hiervan is:<br>
 
 function makeAdder(x) {<br>
 &nbsp;&nbsp;return function(y) {<br>
