@@ -13,3 +13,5 @@ textarea.addEventListener("input", () => {
     timeout = setTimeout(() => console.log("Typed!"), 500);
   });
 Deze code zorgt ervoor dat de log alleen maar gebeurt als de gebruiker een pauze neemt van typen
+
+[H18: HTTP and forms](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H18:-HTTP-and-forms)
