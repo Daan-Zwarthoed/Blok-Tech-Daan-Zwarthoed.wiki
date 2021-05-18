@@ -21,5 +21,7 @@ User:<br>
 &nbsp; mode: String || Array || undefined, <br>
 }
 
+(Ik heb dit nog niet uitgewerkt aangezien backend een week achterloopt)
+
 
 [Progressive Enhancment Betekenis](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progressiveenhancment)
