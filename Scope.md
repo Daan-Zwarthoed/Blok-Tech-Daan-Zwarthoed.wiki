@@ -38,10 +38,10 @@ Dit logt naam1 Daan en naam2 undefined. Dit komt doordat let gescoped is op een 
 
 ### Gebruik van scope in mijn code
 #### Waar?
-Ik maak gebruik van scope vooral voor mijn css. Aangezien ik in mijn project veel werk met componenten en daarvoor allemaal andere css files heb wil ik graag gebruik maken van scopes om te zorgen dat mijn css voor de ene component niet op een andere wordt gebruikt. Hiervoor heb ik dus gebruik gemaakt voor de scopes.
+Ik maak gebruik van scope vooral voor mijn css. Elke pagina heeft namelijk een eigen scss bestand. Ik import al die scss partial bestanden in 1 index.scss bestand. Hierdoor staat al mijn css voor de server wel in 1 bestand. Maar ik moet dan wel zorgen dat de css voor de ene pagina niet wordt aangeroepen op de andere.
 
 #### Hoe?
-Ik heb elke component in de html een class gegeven die de hele component omringd. Die class roep ik in mijn scss aan en daarin schrijf ik dan de scss voor mijn component. Dit zorgt ervoor dat de code die dus in die class staat gescoped is op de bijbehorende component.
+Ik heb elke pagina een class gegeven die de hele pug file omringd. Die class roep ik in de scss bestand van die pagina aan en daarin schrijf ik dan de scss voor mijn component. Dit zorgt ervoor dat de code die dus in die class staat gescoped is op de bijbehorende component.
 
 [Context](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Context)
 
