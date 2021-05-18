@@ -13,14 +13,11 @@
 * [Linters](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/linters)
 * [Build Tool](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/build)
 * [Deployment](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/deployment)
+* [Components](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/component)
 
 ## Server-side
 * [Templating engine](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/templating)
 * [Database structure](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/database)
-
-## Client-side
-* [Javascript concepts](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/concepts)
-* [Components](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/component)
 
 ## Progressive Enhancment
 * [Progressive Enhancment Betekenis](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progressiveenhancment)
