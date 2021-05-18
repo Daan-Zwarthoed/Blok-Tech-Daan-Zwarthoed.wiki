@@ -6,3 +6,5 @@
 
 ### Doelgroep
 Mijn doelgroep tijdens project Tech zijn gamers die teammates zoeken om samen mee te gamen
+
+[Interface](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/interface)
