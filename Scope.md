@@ -1,34 +1,34 @@
 ## Scope
-Scope wanneer je aan het coderen houd is de ruimte waar je bijvoorbeeld een variable kan gebruiken. Een simpel voorbeeld hiervan zie je vaak in javascript.
+Scope wanneer je aan het coderen bent is de ruimte waar je bijvoorbeeld een variable kan gebruiken. Een simpel voorbeeld hiervan zie je vaak in javascript.
 
 var naam = "Daan";<br>
 function logNaam(){<br>
-&nbsp;&nbsp;&nbsp;console.log(naam);<br>
+&nbsp;&nbsp;console.log(naam);<br>
 }<br>
 logNaam();<br>
 
 function defineNaam(){<br>
-&nbsp;&nbsp;&nbsp;var naam = "Daan"';<br>
+&nbsp;&nbsp;var naam = "Daan"';<br>
 }<br>
 function logNaam(){<br>
-&nbsp;&nbsp;&nbsp;console.log(naam);<br>
+&nbsp;&nbsp;console.log(naam);<br>
 }<br>
 defineNaam();<br>
 logNaam();<br>
 
-De eerste functie logt Daan en de tweede logt undefined. Dit komt door scope. In de tweede functie wordt er een variable aangemaakt in een functie. Als je dat doet dan is die variable ook alleen maar te gebruiken in die functie. Die functie is dan de scope
+De eerste functie logt Daan en de tweede logt undefined. Dit komt door scope. In de tweede functie wordt er een variable aangemaakt in een functie, als je een variable aanmaakt in een functie dan is die variable ook alleen maar te gebruiken in die functie. Die functie is dan de scope
 
 ### Var en let
 Var en let zijn allebei manieren om een variable te declareren maar zijn net wat anders als je kijkt naar scope. Var werkt in de scope van functies. En let werkt nog in de scope van blocks. Hier een voorbeeld van:
 
 var check = true;<br>
 function logNaam(){<br>
-&nbsp;&nbsp;&nbsp;if check {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;var naam1 = "Daan";<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;let naam2 = "Tim";<br>
-&nbsp;&nbsp;&nbsp;}<br>
-&nbsp;&nbsp;&nbsp;console.log("naam1", naam1);<br>
-&nbsp;&nbsp;&nbsp;console.log("naam2", naam2);<br>
+&nbsp;&nbsp;if check {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;var naam1 = "Daan";<br>
+&nbsp;&nbsp;&nbsp;&nbsp;let naam2 = "Tim";<br>
+&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;console.log("naam1", naam1);<br>
+&nbsp;&nbsp;console.log("naam2", naam2);<br>
 }<br>
 logNaam();<br>
 
