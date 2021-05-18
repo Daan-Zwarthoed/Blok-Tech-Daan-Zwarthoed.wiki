@@ -11,7 +11,7 @@ Ten tweede zorgt het ervoor dat als je 2 stukken van je website erg op elkaar li
 SCSS/CSS<br>
 Ik heb in mijn app vooral gebruik gemaakt van components voor mijn CSS. Ik heb per pagina een eigen SCSS bestand die ik importeer naar 1 centraal CSS bestand die naar de server wordt toegestuurd.<br>
 Pug<br>
-Ik maak in mijn normale pagina's niet gebruik van components zoals je ziet in frameworks als Vue aangezien dat niet erg gesupport is in pug. Wat ik wel doe is extends gebruiken naar mijn index.pug om zo niet op elke pagina mijn header en footer in te hoeven laden.<br>
+Ik maak in mijn normale pagina's niet gebruik van components zoals je ziet in frameworks als Vue aangezien dat niet erg gesupport is in pug. Wat ik wel doe is extends gebruiken naar mijn index.pug om zo niet op elke pagina mijn header, footer, css en js neer te zetten.<br>
 Javascript<br>
 Ik heb in dit project zo weinig javascript geschreven dat ik het daar niet nodig voor had.<br>
 
