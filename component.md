@@ -15,5 +15,8 @@ Ik maak in mijn normale pagina's niet gebruik van components voor mijn pug files
 Javascript<br>
 Ik heb in dit project zo weinig javascript geschreven dat ik het daar niet nodig voor had.<br>
 
+## Mijn file systeem
+![Voorbeeld van mijn file systeem](https://docs.google.com/drawings/d/e/2PACX-1vRowls-RKHQRTTFkCtetc04KUpr1OePv3r3xlTQnXfhN19MJ6QHEDqm2ylk0Ue6EexwY9vx4VSXa_9p/pub?w=208&h=721)
+
 
 [Templating engine](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/templating)
