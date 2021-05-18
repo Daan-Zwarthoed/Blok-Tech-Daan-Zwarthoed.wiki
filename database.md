@@ -2,7 +2,7 @@
 
 In mijn database ga ik 2 dingen opslaan. De filter van een gebruiker en gebruikers zelf. Dit is hoe dat er ongeveer uit gaat zien:
 
-Filter:
+Filter:<br>
 {<br>
 &nbsp; id: String, <br>
 &nbsp; game: String, <br>
@@ -11,8 +11,8 @@ Filter:
 &nbsp; mode: String || Array || undefined, <br>
 }
 
-User:
-{
+User:<br>
+{<br>
 &nbsp; id: String, <br>
 &nbsp; name: String, <br>
 &nbsp; game: String, <br>
