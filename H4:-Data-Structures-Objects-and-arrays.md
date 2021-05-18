@@ -77,3 +77,5 @@ console.log(name);
 Dit logt Daan
 
 omdat normale object values op je computer worden opgelsagen als de paden naar waar de value staat moet je om het op te kunnen sturen die objecten omzetten naar JSON. Dit doe je met JSON.stringify en weer terug doe je dat met JSON.parse(string)
+
+[H5: Higher order functions](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H5:-Higher-order-functions)
