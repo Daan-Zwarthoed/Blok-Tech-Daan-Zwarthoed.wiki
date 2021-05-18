@@ -35,3 +35,5 @@ console.log(localStorage.getItem("username"));
 localStorage.removeItem("username");
 
 Zo kan je localStorage gebruiken. sessionStorage doet hetzelfde maar dan met de hele browser
+
+[Markdown](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/markdown-sammenvatting)
