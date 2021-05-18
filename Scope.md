@@ -41,6 +41,5 @@ Ik maak gebruik van scope vooral voor mijn css. Aangezien ik in mijn project vee
 #### Hoe?
 Ik heb elke component in de html een class gegeven die de hele component omringd. Die class roep ik in mijn scss aan en daarin schrijf ik dan de scss voor mijn component. Dit zorgt ervoor dat de code die dus in die class staat gescoped is op de bijbehorende component.
 
-
-
+[Context](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Context)
 
