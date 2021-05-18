@@ -9,3 +9,5 @@
 2. Wanneer ik een game, casual of ranked en mode kies om op te filteren, Wil ik andere zien die aan die filters voldoen, Zodat ik met die mensen die hetzelfde willen als ik kan gaan gamen
 
 Ik vind deze job story interessant omdat filteren iets is dat je vaak moet doen en ook erg belangrijk is voor later. Daarnaast is het een groot gedeelte van de app die ook erg belangrijk is.
+
+[Requirments](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/requirments)
