@@ -4,21 +4,21 @@ In mijn database ga ik 2 dingen opslaan. De filter van een gebruiker en gebruike
 
 Filter:
 {<br>
-> id: String, <br>
-> game: String, <br>
-> rankedOfCasual: String || Array || undefined, <br>
-> rank: number || undefined, <br>
-> mode: String || Array || undefined, <br>
+&nbsp; id: String, <br>
+&nbsp; game: String, <br>
+&nbsp; rankedOfCasual: String || Array || undefined, <br>
+&nbsp; rank: number || undefined, <br>
+&nbsp; mode: String || Array || undefined, <br>
 }
 
 User:
 {
-> id: String, <br>
-> name: String, <br>
-> game: String, <br>
-> rankedOfCasual: String || Array || undefined, <br>
-> rank: number || undefined, <br>
-> mode: String || Array || undefined, <br>
+&nbsp; id: String, <br>
+&nbsp; name: String, <br>
+&nbsp; game: String, <br>
+&nbsp; rankedOfCasual: String || Array || undefined, <br>
+&nbsp; rank: number || undefined, <br>
+&nbsp; mode: String || Array || undefined, <br>
 }
 
 
