@@ -13,3 +13,5 @@ Voor mijn project gebruik ik mijn command line voor een hoop dingen. Hieronder e
    * console.log() in de server.js
 * packages installeren
    * npm install
+
+[Coding standards](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/standards)
