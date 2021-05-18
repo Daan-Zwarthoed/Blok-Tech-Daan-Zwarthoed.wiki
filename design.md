@@ -13,4 +13,7 @@ Lightblue voor buttons en linkjes
 ### Font-family
 font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
 
+### Design
+![Design](https://docs.google.com/drawings/d/e/2PACX-1vS668mqTB9u2b4MgdRKYI1es9sf4KEQU-ZGfPMUhFS8ZSAbtaSbm_2LWu2f29lYhL8jUiz44hDYYWR0/pub?w=345&h=616)
+
 [Version control](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/git)
