@@ -23,3 +23,5 @@ Je kan hier ook 3xbackTickcodeTaal 3xbackTick <br>
 In een code blok kan je ook - en + gebruiken om aan te geven welke lines je hebt weggehaald en toegevoegd
 
 Met # kan je linken naar andere issues die mensen hebben gehad
+
+[Feedback](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/feedback)
