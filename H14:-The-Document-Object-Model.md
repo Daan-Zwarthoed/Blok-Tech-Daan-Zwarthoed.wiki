@@ -30,3 +30,5 @@ clientHeight en clientWidth geven de hoeveelheid pixels die een element opneemt 
 Om de positie van een element te vinden gebruik je getBoundingClientRect dit geeft een object terug met top, bottom, left, en right. Als je dit accuraat wilt met de hele pagina moet je hieraan de pageXOffset en pageYOffset toevoegen.
 
 Als je met style.name werkt kan dat onhandig zijn bij bijvoorbeeld font-family. Dit is zo gemaakt dat je dat dan mag schrijven als style.fontFamily
+
+[H15: Handeling events](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H15:-Handeling-events)
