@@ -8,10 +8,10 @@ event.stopPropagation() stopt het event van verder gaan
 event.preventDefault() stopt de default dingen die een bepaald event doet. Submit refreshed bijvoorbeeld de pagina.
 event scripts wachten op alle andere code die aan het runnen is om klaar te zijn om aan de beurt te komen. Dus zorg dat je niet een lange loop hebt die veel tijd kost anders wordt je site erg langzaam
 
-textarea.addEventListener("input", () => {
-    clearTimeout(timeout);
-    timeout = setTimeout(() => console.log("Typed!"), 500);
-  });
+textarea.addEventListener("input", () => {<br>
+&nbsp; clearTimeout(timeout);<br>
+&nbsp; timeout = setTimeout(() => console.log("Typed!"), 500);<br>
+});<br>
 Deze code zorgt ervoor dat de log alleen maar gebeurt als de gebruiker een pauze neemt van typen
 
 [H18: HTTP and forms](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H18:-HTTP-and-forms)
