@@ -41,4 +41,5 @@
 
 ## Meta
 * [Feedback](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/feedback)
+* [Process](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/process)
 * [Resources](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/resources)
