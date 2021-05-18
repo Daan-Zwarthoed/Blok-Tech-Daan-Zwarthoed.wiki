@@ -1,6 +1,6 @@
 ## Feedback
 
-Ik heb voor deze deliverable een keer feedback gehad van Zain. Zijn aanmerkingen waren toen:
+Ik heb voor deze deliverable een keer feedback gehad op 17-05-2021 van Zain. Zijn aanmerkingen waren toen:
 1. De installation guide was nog niet uitgebreid genoeg want er zat nog geen git clone in
 1. Wireframe was erg basic en klopte niet met mijn site zelf
 1. Job story moest ik nog duidelijker formuleren
