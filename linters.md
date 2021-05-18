@@ -8,3 +8,5 @@ Ik gebruik prettier. Dit is net zoals bij Eslint wat iedereen gebruikt en waar i
 
 ### formatter-pug
 Daarnaast gebruik ik voor het formatten van mijn pug files de formatter-pug. Dit zorgt ervoor dat ik mijn pug files kan formatten en scheelt veel tijd omdat je met pug files zonder clossing tags werkt het heel belangrijk is om de spacing van je files goed te hebben
+
+[Coding standards](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/standards)
