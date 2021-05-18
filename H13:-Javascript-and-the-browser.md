@@ -17,3 +17,5 @@ Het eerste is dus het protocol dat je gebruikt. Dan welke server je de document 
 HTTPS betekent dat de server beveiligd is.
 
 Een programma moet je zien alsof het in een leuke box zit waar het fijn in zit en daarin alles kan doen. Maar om die box zitten wel enorme muren om te zorgen dat de site niet iets kan doen op jouw computer of een virus kan installeren. Soms zit er dan wel een gat in die muur waar hackers gebruik van maken om bij data te komen. Die wordt dan snel dichtgemetseld tot de volgende weer wordt gevonden.
+
+[H14: The Document Object Model](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H14:-The-Document-Object-Model)
