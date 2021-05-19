@@ -1,8 +1,8 @@
 ## Text editor
 
 ### Text editors die ik heb gebruikt
-Het begon bij mij met brackets. Dit is een hele basic en simpele code editor die wij in het eerste jaar van CMD gebruikte omdat het erg helpt met het begrijpen van de basics van coderen. Ik wilde toen graag en iets meer advanced editor en toen was ik Atom tegengekomen.<br>
-Atom is ook een veelgebruikte editor met enorm veel packages die je kan downloaden. Voor mij persoonlijk vond ik alleen de GUI van Atom vrij onduidelijk. Ik kon vaak niet vinden waar packages waren en als ik ze had gedownload wist ik vaak niet of ze ook goed werkte. Daarnaast heeft Atom ook niet een ingebouwde terminal wat ik heel fijn vindt werken.<br>
+Het begon bij mij met [brackets](http://brackets.io/). Dit is een hele basic en simpele code editor die wij in het eerste jaar van CMD gebruikte omdat het erg helpt met het begrijpen van de basics van coderen. Ik wilde toen graag en iets meer advanced editor en toen was ik Atom tegengekomen.<br>
+[Atom](https://atom.io/) is ook een veelgebruikte editor met enorm veel packages die je kan downloaden. Voor mij persoonlijk vond ik alleen de GUI van Atom vrij onduidelijk. Ik kon vaak niet vinden waar packages waren en als ik ze had gedownload wist ik vaak niet of ze ook goed werkte. Daarnaast heeft Atom ook niet een ingebouwde terminal wat ik heel fijn vindt werken.<br>
 Toen ben ik op het advies van een vriend overgestapt op Visual Studio Code. Dit is ook de code editor die het bedrijf waarbij ik stage heb gelopen werkte. Ik vind dit super fijn voor veel redenen zoals je hieronder verder kan lezen:
 
 ### Waarom Visual Studio Code?
