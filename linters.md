@@ -1,7 +1,7 @@
 ## Linter
 
 ### Wat is een linter?
-Linters helpen jou met het voorkomen van errors in vooral jou javascript code. Ze zoeken naar dingen die jij over het hoofd kan zien in je javascript zoals gemiste punt comma's, missende brackets of juist teveel brackets, functie's bedoeld voor array's op een string callen enzovoort. Het helpt je hierdoor veel errors te vangen en duidelijk te maken waar en wat je fout doet.
+Linters helpen jou met het voorkomen van errors in vooral jou javascript code. Ze zoeken naar dingen die jij over het hoofd kan zien zoals gemiste punt comma's, missende brackets of juist teveel brackets, functie's bedoeld voor array's op een string callen enzovoort. Het helpt je hierdoor veel errors te vangen en duidelijk te maken waar en wat je fout doet.
 
 ### Wat zijn de keuzes in linters?
 Voor linters zijn er 2 populaire keuze's [jshint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.jshint) met 1,9 miljoen installs en [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) met 14.5 miljoen installs. In [een artikel](https://www.testim.io/blog/eslint-vs-jshint/) dat ik online las kwam het erop neer dat ESLint over het algemeen betere error messages geeft dan jshint. Jshint heeft wel betere documentatie dan ESHint maar daar houden de voordelen wel op.
@@ -13,6 +13,7 @@ Ik heb gekozen voor ESLint omdat dit bij verre de meest gedownloade linter is. D
 
 ### Wat is een formatter?
 Een formatter is een plugin die je kan installeren in je code editor om te helpen met verkeerde hoeveelheid tabjes of spaties in je code. Een formatter zet dan voor jou al je code zo overzichtelijk mogelijk neer om duidelijkheid en consistentie te creëren in jouw code.
+![voorbeeld formatter](https://docs.google.com/drawings/d/e/2PACX-1vSfwqAOp_igUakNiLfbDKjsIAkHhE--mutU76bnbM7s5oNJfRqP8XdqyiCzDZi607dtSjKqu02yfXnY/pub?w=778&h=149)
 
 ### Keuzes in formatter
 Voor een formatter zijn er 2 populaire keuzes [beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify) met 6.7 miljoen installs en [prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) 12.6 miljoen installs. Wat is dan het verschil?<br>
