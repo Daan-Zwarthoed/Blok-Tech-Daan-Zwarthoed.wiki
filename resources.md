@@ -18,6 +18,8 @@ Sass: Syntactically Awesome Style Sheets. (2021). Geraadpleegd van https://sass-
 
 Scribbr. (2021, 20 april). Scribbr APA Generator - Genereer gratis bronnen in APA-stijl. Geraadpleegd van https://www.scribbr.nl/bronnengenerator/apa/
 
+Testim, T. (2020, 18 april). ESLint vs. JSHint: A Comparison and How to Choose. AI-Driven E2E Automation with Code-like Flexibility for Your Most Resilient Tests. https://www.testim.io/blog/eslint-vs-jshint/
+
 The term “Context” in programming? (2011, 26 mei). Geraadpleegd van https://stackoverflow.com/questions/6145091/the-term-context-in-programming
 
 Tse, T. (2017, 15 februari). What is Progressive Enhancement and Why Should You Care? Geraadpleegd van https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
