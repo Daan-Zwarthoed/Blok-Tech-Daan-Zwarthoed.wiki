@@ -25,7 +25,7 @@ Naast de linters en formatters waarover je [hier](https://github.com/Daan-Zwarth
 ### Verandert in mijn settings
 In mijn settings heb ik maar 2 dingen verandert. <br>
 * Dat is de word wrap aan zetten. Word wrap staat bij default uit. Alleen ik vindt het heel irritant werken als je horizontaal moet scrollen in de editor. Dus ik heb dit aangezet zodat mijn lines worden gewraped als ze te groot zijn.
-* Daarnaast heb ik gezorgd dat de file automatisch geformat wordt als ik de file save. Ik heb namelijk nogal de habit om te vergeten mijn code te formatten dus hierdoor vergeet ik dat niet.
+* Daarnaast heb ik gezorgd dat de file automatisch geformat wordt als ik de file save. Ik heb namelijk nogal de habit om te vergeten mijn code te formatten dus hierdoor maakt dat niet uit.
 
 ![Mijn text editor](https://docs.google.com/drawings/d/e/2PACX-1vT_pKlTDkD8SdNsSnOyzStNUuHh4_CCLgpjgoAtkdQt3A0qxbU8R0thh9VliLTJVhl5sFbnQ-brkswV/pub?w=1393&h=872)
 
