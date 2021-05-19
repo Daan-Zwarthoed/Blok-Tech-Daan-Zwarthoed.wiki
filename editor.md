@@ -14,7 +14,7 @@ Toen ben ik op het advies van een vriend overgestapt op Visual Studio Code. Dit 
 1. Je hebt geen settings.json file nodig. Dit zit in Visual Studio Code verwerkt. Als je bovenin naar code -> prefrences -> Settings gaat heb je daar al een GUI van een settings.json file.
 
 ### Thema's
-Ik gebruik voor Visual Studio code dark+. Dit is een dark theme die je kan zien onderaan de pagina. Ik gebruik deze omdat ik dark themes veel fijner vind aangezien ik niet zo last krijg van mijn ogen. Ik gebruik eigenlijk voor alles als ik de kans heb dark theme. (Zelfs github is voor mij in dark theme)
+Ik gebruik voor Visual Studio code dark+. Dit is de default dark theme die je kan zien onderaan de pagina. Ik gebruik deze omdat ik dark themes veel fijner vind aangezien ik niet zo last krijg van mijn ogen. Ik gebruik eigenlijk voor alles als ik de kans heb dark theme. (Zelfs github is voor mij in dark theme). Van alle dark themes vind ik deze het fijnste aangezien de achtergrond een beetje een normale kleur blijft en de rest van de tekst het meeste contrast heeft met de achtergrond en elkaar.
 
 ### Extensions
 Naast de linters en formatters waarover je [hier](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/linters) kan lezen gebruik ik 3 extensions:<br>
