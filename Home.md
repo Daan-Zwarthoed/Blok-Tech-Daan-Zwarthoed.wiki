@@ -1,4 +1,4 @@
-## Welcome in mijn matching app wiki!
+## Welkom in mijn matching app wiki!
 
 In dit project heb ik een matching app gemaakt voor gamers!
 
