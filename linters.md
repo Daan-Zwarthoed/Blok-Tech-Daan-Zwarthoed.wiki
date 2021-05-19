@@ -7,7 +7,7 @@ Linters helpen jou met het voorkomen van error in vooral jou javascript code. Ze
 Voor linters zijn er 2 populaire keuze's [jshint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.jshint) met 1,9 miljoen installs en [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) met 14.5 miljoen installs. In [een artikel](https://www.testim.io/blog/eslint-vs-jshint/) dat ik online las kwam het erop neer dat JSHint een goede maar lastige linter is vergeleken met ESLint die duidelijkere error messages geeft. 
 
 ### ESlint
-Ik heb gekozen voor ESLint omdat dit de meest gedownloade linter is. Het de makkelijkste error messages geeft en ik er al aan gewend ben. Dus ik zie geen reden voor mij om over te stappen naar jshint.
+Ik heb gekozen voor ESLint omdat dit bij vere de meest gedownloade linter is. Het de makkelijkste error messages geeft en ik er al aan gewend ben. Dus ik zie geen reden voor mij om over te stappen naar jshint.
 
 ## formatters
 
@@ -19,7 +19,7 @@ Voor een formatter zijn er 2 populaire keuzes [beautify](https://marketplace.vis
 De keuze tussen formatter zit hem in customizability. Aan de ene kant heb je prettier die erg simpel is. Je download het en het doet zijn taak en zorgt voor consistency in je project. Beautify is heel anders, beautify kan je namelijk erg customizen naar hoe jij het wilt hebben. Dus het is de afweging tussen consistent en simpel of meer customizing naar wat jij fijn vind maar lastig en minder consistent. <br>
 
 ### prettier
-Voor dit project heb ik gekozen voor prettier aangezien ik het bij het bij vere de meest gedownloade formatter is, ik wil mijn code gewoon consistent hebben en ik heb het nog niet nodig om mijn formatter te kunnen customizen. <br>
+Voor dit project heb ik gekozen voor prettier aangezien ik het netzoals ESLint de meest gedownloade formatter is. Daarnaast wil ik mijn code gewoon consistent hebben en ik heb het nog niet nodig om mijn formatter te kunnen customizen. <br>
 Wat wel een nadeel is aan prettier is dat het niet alle soorten files kan formatten, bijvoorbeeld pug files kan prettier niks mee dus hiervoor moet je aparte formatters downloaden.
 
 ### formatter-pug
