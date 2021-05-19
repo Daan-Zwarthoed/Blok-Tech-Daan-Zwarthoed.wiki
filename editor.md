@@ -23,7 +23,7 @@ Ik gebruik voor Visual Studio code dark+. Dit is de default dark theme die je ka
 Naast de linters en formatters waarover je [hier](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/linters) kan lezen gebruik ik 3 extensions:<br>
 * [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme) geeft elke soort file een eigen icoon om meer duidelijkheid te geven op welke file ik klik. Dit maakt het voor mij makkelijker om door al mijn files in het project heen te gaan.
 * [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense) helpt met het autocompleten van files. Dit maakt het schrijven van de paths naar files toe een stuk makkelijker.
-* [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer-2) zoals het zegt kleurt dit de brackets van blokken die bij elkaar horen. Ik zag toevallig in de wiki van Samantha dat dit bestond en heb dit meteen ook gedownload aangezien het uitzoeken welke bracket nou bij welke bracket hoort echt een life struggle van mij is.
+* [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer-2) zoals het zegt kleurt dit de brackets van blokken die bij elkaar horen. Ik zag toevallig in de wiki van Samantha dat dit bestond en heb dit meteen ook gedownload aangezien het uitzoeken welke bracket nou bij welke bracket hoort echt een life struggle van mij was.
 
 ### Verandert in mijn settings
 In mijn settings heb ik maar 2 dingen verandert. <br>
