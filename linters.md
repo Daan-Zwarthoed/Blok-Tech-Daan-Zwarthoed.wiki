@@ -13,7 +13,7 @@ Ik heb gekozen voor ESLint omdat dit bij verre de meest gedownloade linter is. D
 ## formatters
 
 ### Wat is een formatter?
-Een formatter is een plugin die je kan installeren in je code editor om te helpen met verkeerde hoeveelheid tabjes of spaties in je code. Een formatter zet dan voor jou al je code zo overzichtelijk mogelijk neer om duidelijkheid en consistentie te creëren in jouw code.
+Een formatter is een plugin die je kan installeren in je code editor om te helpen met verkeerde hoeveelheid tabjes, spaties of linebreaks in je code. Een formatter zet dan voor jou al je code zo overzichtelijk mogelijk neer om duidelijkheid en consistentie te creëren in jouw code.
 ![voorbeeld formatter](https://docs.google.com/drawings/d/e/2PACX-1vSfwqAOp_igUakNiLfbDKjsIAkHhE--mutU76bnbM7s5oNJfRqP8XdqyiCzDZi607dtSjKqu02yfXnY/pub?w=778&h=149)
 
 ### Keuzes in formatter
