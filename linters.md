@@ -1,7 +1,8 @@
 ## Linter
 
 ### Wat is een linter?
-Linters helpen jou met het voorkomen van errors in vooral jou javascript code. Ze zoeken naar dingen die jij over het hoofd kan zien zoals gemiste punt comma's, missende brackets of juist teveel brackets, functie's bedoeld voor array's op een string callen enzovoort. Het helpt je hierdoor veel errors te vangen en duidelijk te maken waar en wat je fout doet.
+Linters helpen jou met het voorkomen van errors in vooral jou javascript code. Ze zoeken naar dingen die jij over het hoofd kan zien zoals gemiste punt comma's, missende brackets of juist teveel brackets, functie's bedoeld voor array's op een string callen enzovoort. Het helpt je hierdoor veel errors te vangen en duidelijk te maken waar en wat je fout doet. In de foto zie je nog een voorbeeld van een linter error
+![Voorbeeld linter error](https://docs.google.com/drawings/d/e/2PACX-1vRfLkty6WchhWqTIHVriVnfpQcTQ-DlL4IxqVeO0FHMaZdvOv8w5Wf1Il6mlEw_KY8r3vPdTRgm7CUa/pub?w=641&h=172)
 
 ### Wat zijn de keuzes in linters?
 Voor linters zijn er 2 populaire keuze's [jshint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.jshint) met 1,9 miljoen installs en [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) met 14.5 miljoen installs. In [een artikel](https://www.testim.io/blog/eslint-vs-jshint/) dat ik online las kwam het erop neer dat ESLint over het algemeen betere error messages geeft dan jshint. Jshint heeft wel betere documentatie dan ESHint maar daar houden de voordelen wel op.
