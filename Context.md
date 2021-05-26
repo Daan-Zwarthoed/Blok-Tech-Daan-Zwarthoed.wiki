@@ -93,5 +93,14 @@ Dit is alle code binnen elke functie. Aangezien je ook meerder functies kan hebb
 #### Eval functional execution context
 Eval is een eigen functie die bepaalde berekeningen voor jou kan doen. Het heeft hierdoor een eigen scope. Belangrijk om te weten is dat je eval nooit moet gebruiken aangezien het gebruikt kan worden om jouw site te hacken.
 
+### Bronnen
+
+https://blog.bitsrc.io/understanding-execution-context-and-execution-stack-in-javascript-1c9ea8642dd0
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval
+
+https://github.com/samanthavz/project-tech/wiki/Context
+
+https://press.rebus.community/programmingfundamentals/chapter/scope/
 
 [Hoisting](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Hoisting)
