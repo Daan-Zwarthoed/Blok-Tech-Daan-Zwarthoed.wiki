@@ -1,5 +1,5 @@
 ## Closure
-Closure gaat weer nauw samen met [scope](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Scope). Het houd in dat de inner functie van een andere functie access heeft tot de variabelen in de outer functie.
+Closure gaat weer nauw samen met [scope](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Scope). Het houd in dat de inner functie van een functie access heeft tot de variabelen in de outer functie. Hier een voorbeeld:
 
 ```
 function user() {
@@ -24,8 +24,7 @@ var add10 = makeAdder(10);
 console.log(add5(2));  // 7
 console.log(add10(2)); // 12
 ```
-Wat je namelijk hier doet is de outer function opslaan in een variabele met een eigen parameter. Die opgeslagen function kan je dan nog een keer callen met een eigen parameter. Die parameter waarmee je dat called wordt dan de parameter van de inner function.
- 
-Dit is voor mijn project veel te advanced om nodig te hebben dus dit gebruik ik daarom ook niet
+Wat je namelijk hier doet is de outer function opslaan in een variabele met een eigen parameter. Dus `add5` met de parameter 5 en `add10` met de parameter 10. 5 en 10 zijn hier dus paramter x<br>
+Die opgeslagen function kan je dan callen met nog een parameter. Die parameter waarmee je dat called wordt dan de parameter van de inner function. Dus parameter y. Dit voorbeeld is niet een erg bruikbaar in een project maar helpt wel met het begrijpen van closure.
 
 [H4: Data Structures Objects and arrays](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H4:-Data-Structures-Objects-and-arrays)
