@@ -1,38 +1,41 @@
 ## Scope
 Scope wanneer je aan het coderen bent is de ruimte waar je bijvoorbeeld een variable kan gebruiken. Een simpel voorbeeld hiervan zie je vaak in javascript.
 
-var naam = "Daan";<br>
-function logNaam(){<br>
-&nbsp;&nbsp;console.log(naam);<br>
-}<br>
-logNaam();<br>
+```
+var naam = "Daan";
+function logNaam(){
+  console.log(naam); // Daan
+}
+logNaam();
+```
 
-I-I
-
-function defineNaam(){<br>
-&nbsp;&nbsp;var naam = "Daan"';<br>
-}<br>
-function logNaam(){<br>
-&nbsp;&nbsp;console.log(naam);<br>
-}<br>
-defineNaam();<br>
-logNaam();<br>
+```
+function defineNaam(){
+  var naam = "Daan"';
+}
+function logNaam(){
+  console.log(naam); // Daan
+}
+defineNaam();
+logNaam();
+```
 
 De eerste functie logt Daan en de tweede logt undefined. Dit komt door scope. In de tweede functie wordt er een variable aangemaakt in een functie, als je een variable aanmaakt in een functie dan is die variable ook alleen maar te gebruiken in die functie. Die functie is dan de scope
 
 ### Var en let
 Var en let zijn allebei manieren om een variable te declareren maar zijn net wat anders als je kijkt naar scope. Var werkt in de scope van functies. En let werkt nog in de scope van blocks. Hier een voorbeeld van:
-
-var check = true;<br>
-function logNaam(){<br>
-&nbsp;&nbsp;if check {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;var naam1 = "Daan";<br>
-&nbsp;&nbsp;&nbsp;&nbsp;let naam2 = "Tim";<br>
-&nbsp;&nbsp;}<br>
-&nbsp;&nbsp;console.log("naam1", naam1);<br>
-&nbsp;&nbsp;console.log("naam2", naam2);<br>
-}<br>
-logNaam();<br>
+```
+var check = true;
+function logNaam(){
+  if (check) {
+    var naam1 = "Daan";
+    let naam2 = "Tim";
+  }
+  console.log(naam1); // Daan
+  console.log(naam2); // undefined
+}
+logNaam();
+```
 
 Dit logt naam1 Daan en naam2 undefined. Dit komt doordat let gescoped is op een blok dus tussen {} terwijl var gescoped is op de functie. Ik gebruik in mijn code let aangezien dit preciezer is dan var en dus zorgt voor minder errors voor mij.
 
@@ -44,4 +47,3 @@ Ik maak gebruik van scope vooral voor mijn css. Elke pagina heeft namelijk een e
 Ik heb elke pagina een class gegeven die de hele pug file omringd. Die class roep ik in de scss bestand van die pagina aan en daarin schrijf ik dan de scss voor mijn component. Dit zorgt ervoor dat de code die dus in die class staat gescoped is op de bijbehorende pug file.
 
 [Context](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Context)
-
