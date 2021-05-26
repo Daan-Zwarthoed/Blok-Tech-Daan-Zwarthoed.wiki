@@ -16,7 +16,7 @@ console.log(b); // undefined
 A logt hier wel en b logt hier niet. De code maakt hier a aan als een global variabele terwijl b een local variabele is. a wordt dus gehoist.
 
 ### Variable hoisting
-De andere manier van hoisting is interresant. Wat de engine namelijk doet als hij jou code leest is eerst alle `vars` in jou code naar de bovenkant van je code zetten. Dat zorgt ervoor dat als je die variabele dus aanroept voordat hij is gedefined. Hij al wel weet dat de variabele bestaat, maar alleen nog niet weet wat de value is. Een voorbeeld hiervan is:
+De andere manier van hoisting is variabele hoisting. Variabele hoisting houd in dat als je een variabele aanroept voordat hij is gedefined. Hij al wel weet dat de variabele bestaat, maar alleen nog niet weet wat de value is. Dit komt doordat de engine terwijl hij jou code leest eerst alle `vars` in jou code naar de bovenkant van je code zet. Een voorbeeld hiervan is:
 ```
 console.log(naam); // undefined
 var naam = "Daan";
@@ -28,6 +28,6 @@ var naam;
 console.log(naam); // undefined
 naam = "Daan";
 ```
-Met let, const en functions werkt dit niet zo, zij lezen het gewoon zoals het bovenste voorbeeld. Dit is nog een reden waarom ik in mijn project let en const gebruik om te voorkomen dat ik per ongeluk iets hoist en er wel voor zorg dat ik gewoon eerst mijn variabele aanmaak voordat ik ze gebruik.
+Met let, const en functions werkt dit niet zo, zij lezen het gewoon zoals het bovenste voorbeeld en worden dus niet gehoist. Dit is nog een reden waarom ik in mijn project let en const gebruik om te voorkomen dat ik per ongeluk iets hoist en er wel voor zorg dat ik gewoon eerst mijn variabele aanmaak voordat ik ze gebruik.
 
 [Closure](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Closure)
