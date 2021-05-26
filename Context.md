@@ -16,8 +16,71 @@ var user = {
 };
 user.logUser();
 ```
-Hier log je dus `this` in het object user en het geeft je het object ook terug. Je kan ook de context meegeven. Dat doe je met Call
+Hier log je dus `this` in het object user en het geeft je het object ook terug. Je kan ook de context meegeven. Dat doe je met call, apply en bind
 
 #### Call
+```
+function logUser() {
+  console.log(this); // { naam: 'Daan', age: '19' }
+}
+
+var user = {
+  naam: "Daan",
+  age: "19",
+};
+
+logUser.call(user); 
+```
+
+#### apply
+Apply en call doen beide precies hetzelfde op 1 ding na. Als je bij apply voor de functie parameters een array meestuurd zal hij deze automatisch splitten in de aparte parameters inplaats van gewoon de array meesturen zoals je in het voorbeeld kan zien:
+```
+function logUser(height, eyeColor) {
+  console.log(this);
+  console.log(height);
+  console.log(eyeColor);
+}
+
+var user = {
+  naam: "Daan",
+  age: "19",
+};
+
+logUser.call(user, [175, "blue"]); 
+// dit logt 
+// { naam: 'Daan', age: '19' }
+// [ 175, 'blue' ]
+// undefined
+
+logUser.apply(user, [175, "blue"]);
+// dit logt
+// { naam: 'Daan', age: '19' }
+// 175
+// blue
+
+```
+
+#### bind
+Wat bind anders doet dan call en apply is dat het een kopie maakt van de functie waarop je het called en bind aan de this daarin jou meegegeven object. Bind gebruik je dus als je niet meteen de functie wilt callen wat call en apply wel doen. Maar er eerst een kopie van wil maken. Later kunnen we dan nog andere parameters meegeven aan deze nieuw gemaakte functie. Hier een voorbeeld:
+ ```
+function logUser(height, eyeColor) {
+  console.log(this);
+  console.log(height);
+  console.log(eyeColor);
+}
+
+var user = {
+  naam: "Daan",
+  age: "19",
+};
+
+var daanUserFunction = logUser.bind(user);
+
+daanUserFunction(175, "blue");
+// dit logt
+// { naam: 'Daan', age: '19' }
+// 175
+// blue
+```
 
 [Hoisting](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Hoisting)
