@@ -5,7 +5,7 @@ Context lijkt heel erg op [scope](https://github.com/Daan-Zwarthoed/Blok-Tech-Da
 Context is de omgeving waarin code dus word aangeroepen. Op een is de eerste context ofwel object waar alles inzit het window object. Op deze window call je functies zet je globale variablen enzovoort.
 
 ### Hoe ziet context er dan uit in je code?
-Context kan je bereiken in je code door `this` te gebruiken. Als je `this` called op een plek zal dat een object geven met daarin de context van waar je het hebt gecalled. Hier een voorbeeld:
+Context kan je bereiken in je code door `this` te gebruiken. Als je `this` called op een plek zal dat een object geven met daarin de context van waar je het hebt gecalled (mits je `this` niet zelf hebt meegegeven). Die context waarin je het hebt gecalled of waarmee je de functie called heet de execution context. Hier een voorbeeld:
 ```
 var user = {
   naam: "Daan",
@@ -82,5 +82,16 @@ daanUserFunction(175, "blue");
 // 175
 // blue
 ```
+
+### Types van execution context 
+#### Global execution context (GEC)
+Dit is de grootste context. Waar ik het in het begin over had en bij browsers is dit de window. Alle code die niet al in een object zit zit in de GEC. Hiervan kan er ook maar 1 zijn.
+
+#### Functional execution context (FEC)
+Dit is alle code binnen elke functie. Aangezien je ook meerder functies kan hebben kan je ook meerdere FEC hebben. Zodra je de functie called wordt er een eigen context voor aangemaakt. Elke FEC heeft wel acces tot de GEC net zoals met scope.
+
+#### Eval functional execution context
+Eval is een eigen functie die bepaalde berekeningen voor jou kan doen. Het heeft hierdoor een eigen scope. Belangrijk om te weten is dat je eval nooit moet gebruiken aangezien het gebruikt kan worden om jouw site te hacken.
+
 
 [Hoisting](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Hoisting)
