@@ -1,5 +1,7 @@
 ## Hoisting
-Hoisting heeft veel te maken met scope. Zoals ik zei in het [scope](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Scope) artikel krijgen variabelen die je aanmaakt in een functie een local scope. Ze zijn dus alleen te gebruiken in die functie. Hoisting zorgt ervoor dat je wel een variabele aan kan maken in een functie, maar die variabele krijgt wel een global scope. Dit doe je door de variabele aan te maken zonder var/let/const ervoor te zetten. Bijvoorbeeld:
+
+### Function hoisting
+Function hoisting heeft veel te maken met scope. Zoals ik zei in het [scope](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Scope) artikel krijgen variabelen die je aanmaakt in een functie een local scope. Ze zijn dus alleen te gebruiken in die functie. Function hoisting zorgt ervoor dat je wel een variabele aan kan maken in een functie, maar die variabele krijgt wel een global scope. Dit doe je door de variabele aan te maken zonder var/let/const ervoor te zetten. Bijvoorbeeld:
 
 ```
 function hoist() {
@@ -11,8 +13,10 @@ console.log(a); // 20
 console.log(b); // undefined
 ```
 
-A logt hier wel en b logt hier niet. De code maakt hier a aan als een global variabele terwijl b een local variabele is. a wordt dus gehoist.<br>
-Een ander voorbeeld van hoisting is:
+A logt hier wel en b logt hier niet. De code maakt hier a aan als een global variabele terwijl b een local variabele is. a wordt dus gehoist.
+
+### Variable hoisting
+De andere manier van hoisting is interresant. Wat de engine namelijk doet als hij jou code leest is eerst alle `vars` in jou code naar de bovenkant van je code zetten. Dat zorgt ervoor dat als je die variabele dus aanroept voordat hij is gedefined. Hij al wel weet dat de variabele bestaat, maar alleen nog niet weet wat de value is. Een voorbeeld hiervan is:
 ```
 console.log(naam); // undefined
 var naam = "Daan";
@@ -24,7 +28,6 @@ var naam;
 console.log(naam); // undefined
 naam = "Daan";
 ```
-
 Met let, const en functions werkt dit niet zo, zij lezen het gewoon zoals het bovenste voorbeeld. Dit is nog een reden waarom ik in mijn project let en const gebruik om te voorkomen dat ik per ongeluk iets hoist en er wel voor zorg dat ik gewoon eerst mijn variabele aanmaak voordat ik ze gebruik.
 
 [Closure](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Closure)
