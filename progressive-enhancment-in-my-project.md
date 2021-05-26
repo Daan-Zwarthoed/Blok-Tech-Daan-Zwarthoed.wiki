@@ -9,6 +9,6 @@ Dit is gewoon de site. De CSS maakt het mooier en overzichtelijker wat er van je
 
 ### Met JS (Rechts)
 Javascript doet maar 1 dingen in mijn site:<br>
-Het zorgt er alleen maar voor dat de nog geen filter fixed maakt aan de onderkant van de pagina als je scrolled en je geen filters hebt.
+Het zorgt er alleen maar voor dat de nog geen filter fixed maakt aan de onderkant van de pagina als je scrolled en je geen filters hebt. Dit is niet verplicht, maar helpt de gebruiker eraan te herinneren om wel filters in te stellen aangezien dat het zoeken stukken makkelijker maakt.
 
 [Scope](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Scope)
