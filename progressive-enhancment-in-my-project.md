@@ -2,7 +2,7 @@
 ![Progressive enhancement in mijn project](https://docs.google.com/drawings/d/e/2PACX-1vQ8anh5_kh6wy3OdXYyGY6dT24U5fpa5uutSpMOLvhZr4P8utUOK6baokp2Ir6RX3vcyr1tZMcgrGBh/pub?w=1552&h=924)
 
 ### Alleen HTML (Links)
-Je kan het belangrijkste in de site doen. Het ziet er alleen heel lelijk uit.
+Je kan het belangrijkste in de site doen. Het ziet er alleen heel lelijk uit. 
 
 ### HTML en CSS (Midden)
 Dit is gewoon de site. De CSS maakt het mooier en overzichtelijker wat er van je verwacht wordt.
