@@ -10,7 +10,6 @@ Welke scopes zijn er dan?
   * Een block scope lijkt op de local scope. Alleen is het inplaats van binnen de functie binnen elke van deze {} haken. { Alles hierbinnen is dus 1 block scope }
 * Module scope
   * Module scope gaat over modules. Een module is een apart javascript bestand met zijn eigen scope. Zodra jij export called op dat bestand en hem import in bijvoorbeeld jou index.js dan wordt de scope opgeheven tussen die 2.
-block }.
 
 Nu heb je allemaal gehoord wat het allemaal is en wat alles kan "zien". Hier nog een duidelijk voorbeeld met de belangrijkste 3 scopes:
 
