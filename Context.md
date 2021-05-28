@@ -95,12 +95,13 @@ Eval is een eigen functie die bepaalde berekeningen voor jou kan doen. Het heeft
 
 ### Bronnen
 
-https://blog.bitsrc.io/understanding-execution-context-and-execution-stack-in-javascript-1c9ea8642dd0
+Arora, S. (2019, 29 maart). Understanding Execution Context and Execution Stack in Javascript. Medium. https://blog.bitsrc.io/understanding-execution-context-and-execution-stack-in-javascript-1c9ea8642dd0
 
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval
+Busbee, K. L. (2018, 15 december). Scope – Programming Fundamentals. Pressbooks. https://press.rebus.community/programmingfundamentals/chapter/scope/
 
+eval() - JavaScript | MDN. (2021, 5 mei). Mozilla. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval
 https://github.com/samanthavz/project-tech/wiki/Context
 
-https://press.rebus.community/programmingfundamentals/chapter/scope/
+van Zandwijk, S. (2021b). samanthavz/project-tech. GitHub. https://github.com/samanthavz/project-tech/wiki/Context
 
 [Hoisting](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Hoisting)
