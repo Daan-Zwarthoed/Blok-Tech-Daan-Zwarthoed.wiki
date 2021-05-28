@@ -1,10 +1,9 @@
 ## Context
 
 ### Wat is context?
-Context lijkt heel erg op [scope](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Scope). Scope is de variablen die een variabel/functie kan zien. Context is hetzelfde alleen werkt het inplaats van met functies werkt context met objecten. 
-Context is de omgeving waarin code dus word aangeroepen. Op een is de eerste context ofwel object waar alles inzit het window object. Op deze window call je functies zet je globale variablen enzovoort.
+Context is de omgeving waarin code word aangeroepen specifiek van objecten. Het eerste voorbeeld van zon context is het window object. Dat is de grootste context en is waar alles van je web pagina in zit. Maar als je een functie in een object daarin de context logt is dat object de context. Dus context is het object waarin je opdracht wordt uitgevoerd (je kan ook context zelf meegeven maar daar kom ik zo op).
 
-### Hoe ziet context er dan uit in je code?
+#### Maar hoe ziet context er dan uit in je code?
 Context kan je bereiken in je code door `this` te gebruiken. Als je `this` called op een plek zal dat een object geven met daarin de context van waar je het hebt gecalled (mits je `this` niet zelf hebt meegegeven). Die context waarin je het hebt gecalled of waarmee je de functie called heet de execution context. Hier een voorbeeld:
 ```
 var user = {
