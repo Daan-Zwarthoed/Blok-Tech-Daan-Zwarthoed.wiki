@@ -33,4 +33,6 @@ Closures - JavaScript | MDN. (2021, 27 april). Geraadpleegd van https://develope
 
 van Zandwijk, S. (2021c). samanthavz/project-tech. GitHub. https://github.com/samanthavz/project-tech/wiki/Closures
 
+***
+
 [H4: Data Structures Objects and arrays](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H4:-Data-Structures-Objects-and-arrays)
