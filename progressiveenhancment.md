@@ -19,4 +19,10 @@ dit wordt toegepast als display:flex niet supported is
 dit wordt toegepast als display:flex of display:-moz- flex supported is
 }
 
+### Bronnen
+
+Tse, T. (2017, 15 februari). What is Progressive Enhancement and Why Should You Care? Geraadpleegd van https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
+
+***
+
 [Progressive Enhancment in mijn project](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progressive-enhancment-in-my-project)
