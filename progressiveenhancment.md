@@ -1,5 +1,5 @@
 ## Progressive enhancement
-Progressive enhancement is een goede manier om jou code op te bouwen. Het houd in dat jij de basis vindt van wat mensen moeten kunnen doen met jouw site. Vraag aan jezelf wat de main functie is van jou site. Die basis maak je dan mogelijk met alleen HTML. Daarna maak je dat mooi met CSS en meer advanced dingen maak je dan met JS. Als jouw site niet werkt zonder JS moet je dat dan aan het begin van de website weergeven.
+Progressive enhancement is een goede manier om jou code op te bouwen. Het houd in dat jij de basis vindt van wat mensen moeten kunnen doen met jouw site door de vraag te stellen. Wat is de main functie is van mijn site? Die basis maak je dan mogelijk met alleen HTML. Daarna maak je dat mooi met CSS en meer advanced dingen maak je dan met JS. (Als jouw site niet werkt zonder JS moet je dat dan aan het begin van de website weergeven.)
 
 ![Progressive enhancement cake ](https://cdn.shopify.com/s/files/1/0533/2089/files/partners_blog_progressive_enhancement_hero_e1db29d2-6a0e-4df9-8ed9-5888d27940e0.gif?v=1487161323)
 
