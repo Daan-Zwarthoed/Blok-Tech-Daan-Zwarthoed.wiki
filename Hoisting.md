@@ -36,4 +36,6 @@ S. (2021). samanthavz/project-tech. GitHub. https://github.com/samanthavz/projec
 
 Wakio, M. (2021, 25 april). Understanding Hoisting in JavaScript. Geraadpleegd van https://www.digitalocean.com/community/tutorials/understanding-hoisting-in-javascript#:%7E:text=Hoisting%20is%20a%20JavaScript%20mechanism,scope%20is%20global%20or%20local.
 
+***
+
 [Closure](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Closure)
