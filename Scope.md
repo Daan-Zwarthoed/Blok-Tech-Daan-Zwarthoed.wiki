@@ -89,4 +89,6 @@ Busbee, K. L. (2018, 15 december). Scope – Programming Fundamentals. Geraadple
 
 van Zandwijk, S. (2021). samanthavz/project-tech. GitHub. https://github.com/samanthavz/project-tech/wiki/Scope
 
+***
+
 [Context](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Context)
