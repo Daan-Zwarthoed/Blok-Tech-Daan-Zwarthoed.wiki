@@ -87,4 +87,6 @@ Tussen local en global scope maakt var of let niks uit.
 
 Busbee, K. L. (2018, 15 december). Scope – Programming Fundamentals. Geraadpleegd van https://press.rebus.community/programmingfundamentals/chapter/scope/
 
+van Zandwijk, S. (2021). samanthavz/project-tech. GitHub. https://github.com/samanthavz/project-tech/wiki/Scope
+
 [Context](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Context)
