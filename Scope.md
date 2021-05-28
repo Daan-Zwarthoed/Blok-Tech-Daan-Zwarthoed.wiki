@@ -50,7 +50,7 @@ De eerste functie logt Daan en de tweede logt undefined. Hoe werkt dat dan?<br>
 Als jij een variabele aanmaakt binnen een functie dan hoort die variabele bij de local scope van die functie. Een andere functie heeft dan weer een andere local scope en kan die variabele dus niet gebruiken. Er is hier een uitzondering op genaamd [hoisting](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Hoisting) waar ik het later over heb.
 
 ### Verschil var en let/const
-Var en let/const zijn allebei manieren om een variable te declareren maar zijn net wat anders als je kijkt naar scope. Wat var namelijk doet is dat het de block scope negeert. Als we weer even terug gaan naar het eerste voorbeeld dan snap je dat beter. Ik heb in de bovenste let gebruikt en in de onderste var. Kijk is naar de verschillen in de logs van allebei.
+Var en let/const zijn allebei manieren om een variable te declareren maar zijn net wat anders als je kijkt naar scope. Wat var namelijk doet is dat het de block scope negeert. Als we weer even terug gaan naar het eerste voorbeeld dan snap je dat beter. Ik heb in de bovenste let gebruikt en in de onderste var. Kijk is naar de verschillen in de logs van localScope.
 ```
 let globalScope = 1 
 console.log(globalScope, localScope, blockScope) // 1, undefined, undefined
