@@ -27,4 +27,10 @@ console.log(add10(2)); // 12
 Wat je namelijk hier doet is de outer function opslaan in een variabele met een eigen parameter. Dus `add5` met de parameter 5 en `add10` met de parameter 10. 5 en 10 zijn hier dus paramter x<br>
 Die opgeslagen function kan je dan callen met nog een parameter. Die parameter waarmee je dat called wordt dan de parameter van de inner function. Dus parameter y. Dit voorbeeld is niet een erg bruikbaar in een project maar helpt wel met het begrijpen van closure.
 
+### Bronnen
+
+Closures - JavaScript | MDN. (2021, 27 april). Geraadpleegd van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+
+van Zandwijk, S. (2021c). samanthavz/project-tech. GitHub. https://github.com/samanthavz/project-tech/wiki/Closures
+
 [H4: Data Structures Objects and arrays](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/H4:-Data-Structures-Objects-and-arrays)
