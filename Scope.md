@@ -83,13 +83,6 @@ showScope();
 Waarom kan localScope opeens wel bij de blockScope als je var gebruikt? Dit komt dus doordat als je een variabele aanmaakt met var het de block scope negeert. De variabele krijgt de local scope en niet de block scope, met let/const gebeurt dat dus wel. Het is je eigen keuze wat jij fijn vindt werken. Maar ik gebruik liever let en const, omdat die accurater zijn en ik vind de block scope fijn om mee te werken. <br>
 Tussen local en global scope maakt var of let niks uit.
 
-### Gebruik van scope in mijn code
-#### Waar?
-Ik maak gebruik van scope vooral voor mijn css. Elke pagina heeft namelijk een eigen scss bestand. Ik import al die scss partial bestanden in 1 index.scss bestand. Hierdoor staat al mijn css voor de server wel in 1 bestand. Maar ik moet dan wel zorgen dat de css voor de ene pagina niet wordt aangeroepen op de andere.
-
-#### Hoe?
-Ik heb elke pagina een class gegeven die de hele pug file omringd. Die class roep ik in de scss bestand van die pagina aan en daarin schrijf ik dan de scss voor mijn component. Dit zorgt ervoor dat de code die dus in die class staat gescoped is op de bijbehorende pug file.
-
 ### Bronnen
 
 Busbee, K. L. (2018, 15 december). Scope – Programming Fundamentals. Geraadpleegd van https://press.rebus.community/programmingfundamentals/chapter/scope/
