@@ -104,4 +104,6 @@ https://github.com/samanthavz/project-tech/wiki/Context
 
 van Zandwijk, S. (2021b). samanthavz/project-tech. GitHub. https://github.com/samanthavz/project-tech/wiki/Context
 
+***
+
 [Hoisting](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Hoisting)
