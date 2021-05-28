@@ -8,7 +8,7 @@ Een goede manier om progressive enhancement te zien is als een taart. De HTML (l
 ### Waarom progressive enhancement?
 Waarom zou je dan je app bruikbaar moeten maken voor alleen maar HTML? Dit doe je voor 2 doelgroepen. Mensen met oude browsers die geen javascript supporten en mensen die hun javascript uit hebben staan. Sommige mensen zetten namelijk hun javascript uit voor veiligheid, minder advertentie's en minder RAM gebruik. (lees [hier](https://nl.phhsnews.com/what-is-noscript-and-should-you-use-it-to-disable-javascript2574#:~:text=Sommige%20websites%20bieden%20zelfs%20geen,oude%20versie%20van%20de%20pagina.) meer)
 
-### Progressive enhancment in mijn project
+### Progressive enhancement in mijn project
 ![Progressive enhancement in mijn project](https://docs.google.com/drawings/d/e/2PACX-1vQ8anh5_kh6wy3OdXYyGY6dT24U5fpa5uutSpMOLvhZr4P8utUOK6baokp2Ir6RX3vcyr1tZMcgrGBh/pub?w=1552&h=924)
 
 #### Alleen HTML (Links)
