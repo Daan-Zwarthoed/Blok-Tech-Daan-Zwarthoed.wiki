@@ -19,11 +19,8 @@
 * [Templating engine](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/templating)
 * [Database structure](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/database)
 
-## Progressive Enhancment
-* [Progressive Enhancment Betekenis](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progressiveenhancment)
-* [Progressive Enhancment in mijn project](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progressive-enhancment-in-my-project)
-
-## Scope, Context, Hoisting and Closure
+## Progressive Enhancement, Scope, Context, Hoisting and Closure
+* [Progressive Enhancement](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/progressiveenhancment)
 * [Scope](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Scope)
 * [Context](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Context)
 * [Hoisting](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Hoisting)
