@@ -1,7 +1,7 @@
 ## Context
 
 ### Wat is context?
-Context is de omgeving waarin code word aangeroepen specifiek van objecten. Het eerste voorbeeld van zon context is het window object. Dat is de grootste context en is waar alles van je web pagina in zit. Maar als je een functie in een object daarin de context logt is dat object de context. Dus context is het object waarin je opdracht wordt uitgevoerd (je kan ook context zelf meegeven maar daar kom ik zo op).
+Context is de omgeving waarin code word aangeroepen specifiek van objecten. Het eerste voorbeeld van zon context is het window object. Dat is de grootste context en is waar alles van je web pagina in zit. Maar als je een functie in een object hebt en dan in die functie de context logt dan is dat object de context. Dus context is het object waarin je opdracht wordt uitgevoerd (je kan ook context zelf meegeven maar daar kom ik zo op).
 
 #### Maar hoe ziet context er dan uit in je code?
 Context kan je bereiken in je code door `this` te gebruiken. Als je `this` called op een plek zal dat een object geven met daarin de context van waar je het hebt gecalled (mits je `this` niet zelf hebt meegegeven). Die context waarin je het hebt gecalled of waarmee je de functie called heet de execution context. Hier een voorbeeld:
@@ -18,6 +18,7 @@ user.logUser();
 Hier log je dus `this` in het object user en het geeft je het object ook terug. Je kan ook de context meegeven. Dat doe je met call, apply en bind
 
 #### Call
+Met call kan je de context zelf meegeven aan een functie. Zoals ik hieronder doe.
 ```
 function logUser() {
   console.log(this); // { naam: 'Daan', age: '19' }
