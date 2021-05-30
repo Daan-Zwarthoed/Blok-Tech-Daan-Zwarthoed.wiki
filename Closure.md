@@ -25,7 +25,7 @@ console.log(add5(2));  // 7
 console.log(add10(2)); // 12
 ```
 Wat je namelijk hier doet is de outer function opslaan in een variabele met een eigen parameter. Dus `add5` met de parameter 5 en `add10` met de parameter 10. 5 en 10 zijn hier dus paramter x<br>
-Die opgeslagen function kan je dan callen met nog een parameter. Die parameter waarmee je dat called wordt dan de parameter van de inner function. Dus parameter y. Dit voorbeeld is niet een erg bruikbaar in een project maar helpt wel met het begrijpen van closure.
+Die opgeslagen function kan je dan callen met nog een parameter. Die parameter waarmee je dat called wordt dan de parameter van de inner function. Dus parameter y. 
 
 ### Bronnen
 
