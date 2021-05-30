@@ -1,10 +1,10 @@
 ## Hoisting
 
 #### Wat is hoisting?
-Hoisting heeft te maken met een interresante behaviour van javascript. Wat javascript namelijk doet als het jou code leest is dat het eerst alle variabelen en functie's naar de bovenkant van jou code brengt. Dit is hoisting. Dit heeft een aantal gevolgen voor jou code:
+Hoisting heeft te maken met een interresante behaviour van javascript. Wat javascript namelijk doet als het jou code leest is dat het eerst alle variabelen aangemaakt met `var` en functie's naar de bovenkant van jou code brengt. Dit is hoisting. Dit heeft een aantal gevolgen voor jou code:
 
 ### Variable hoisting
-Het eerste is variabele hoisting. Variabele hoisting houd in dat als je een variabele aanroept voordat hij is gedefined. Hij al wel weet dat de variabele bestaat, maar alleen nog niet weet wat de value is. Dit komt zoals ik net zei dat javascript terwijl hij jou code leest eerst alle `vars` in jou code naar de bovenkant van de scope zet. Een voorbeeld hiervan is:
+Het eerste is variabele hoisting. Variabele hoisting houd in dat als je een variabele aanroept met `var` hij al die variabelen naar de bovenkant van die scope brengt. Een voorbeeld hiervan is:
 ```
 console.log(naam); // undefined
 var naam = "Daan";
@@ -30,7 +30,7 @@ function hoisted() {
 Als functie's niet gehoist werden was deze functie nooit mogelijk geweest aangezien je hem aanroept voordat je hem gebruikt. 
 
 ### Undeclared variabele aanmaken 
-Zoals ik zei in het [scope](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Scope) artikel krijgen variabelen die je aanmaakt in een functie een local scope. Ze zijn dus alleen te gebruiken in die functie. Als jij een global variabele wil aanmaken in een functie kan je dat doen door die variabele aan te maken zonder var, let of const ervoor te zetten. Dit zorgt ervoor dat de variabele gehoist wordt naar de gloabal scope. Bijvoorbeeld:
+Zoals ik zei in het [scope](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Scope) artikel krijgen variabelen die je aanmaakt in een functie een local scope. Ze zijn dus alleen te gebruiken in die functie. Als jij een global variabele wil aanmaken in een functie kan je dat doen door die variabele aan te maken zonder var, let of const ervoor te zetten. Dit zorgt ervoor dat de variabele gehoist wordt naar de global scope. Bijvoorbeeld:
 
 ```
 function hoist() {
