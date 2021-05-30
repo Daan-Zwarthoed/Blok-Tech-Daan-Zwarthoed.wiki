@@ -11,7 +11,7 @@ Welke scopes zijn er dan?
 * Module scope
   * Module scope gaat over modules. Een module is een apart javascript bestand met zijn eigen scope. Zodra jij export called op dat bestand en hem import in bijvoorbeeld jou index.js dan wordt de scope opgeheven tussen die 2.
 
-Nu heb je allemaal gehoord wat het allemaal is en wat alles kan "zien". Hier nog een duidelijk voorbeeld met de belangrijkste 3 scopes:
+"Zien" betekent dus of een variabele een andere variabele kan zien als de scope bij elkaar hoort. Hierboven heb ik dus uitgelegd welke scopes welke scopes kunnen zien. Maar hier is voor de zekerheid nog een duidelijk voorbeeld met de 3 belangrijkste scopes.
 
 ```
 let globalScope = 1 
@@ -28,11 +28,11 @@ function showScope(){
 }
 showScope();
 ```
-* globalScope kan geen van de andere variabelen zien
-* localScope kan alleen globalScope zien
-* blockScope kan localScope en globalScope zien
+* globalScope kan alleen globalScope zien
+* localScope kan localScope en globalScope zien
+* blockScope kan blockScope, localScope en globalScope zien.
 
-### local scope
+### Verschillende local scopes
 ```
 function defineEnLogNaam(){
   var naam = "Daan"';
@@ -46,7 +46,7 @@ logNaam();
 ```
 
 De eerste functie logt Daan en de tweede logt undefined. Hoe werkt dat dan?<br>
-Als jij een variabele aanmaakt binnen een functie dan hoort die variabele bij de local scope van die functie. Een andere functie heeft dan weer een andere local scope en kan die variabele dus niet gebruiken. Er is hier een uitzondering op genaamd [hoisting](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Hoisting) waar ik het later over heb.
+Als jij een variabele aanmaakt binnen een functie dan hoort die variabele bij de local scope van die functie. Een andere functie heeft dan weer een andere local scope en kan de variabele in de eerste functie dus niet gebruiken. Er is hier een uitzondering op genaamd [hoisting](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Hoisting) waar ik het later over heb.
 
 ### Verschil var en let/const
 Var en let/const zijn allebei manieren om een variable te declareren maar zijn net wat anders als je kijkt naar scope. Wat var namelijk doet is dat het de block scope negeert. Als we weer even terug gaan naar het eerste voorbeeld dan snap je dat beter. Ik heb in de bovenste let gebruikt en in de onderste var. Kijk is naar de verschillen in de logs van localScope.
