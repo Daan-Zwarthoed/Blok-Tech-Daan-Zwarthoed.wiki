@@ -8,8 +8,8 @@ Welke scopes zijn er dan?
   * Dit is de scope binnen een functie. Je zet iets in een local scope door de variabele aan te maken in een functie. Dingen in dezelfde local scope kunnen elkaar zien en dingen in een local scope kunnen alles in de global scope zien.
 * Block scope
   * Een block scope lijkt op de local scope. Alleen is het inplaats van binnen de functie binnen elke van deze {} haken. { Alles hierbinnen is dus 1 block scope }
-* Module scope
-  * Module scope gaat over modules. Een module is een apart javascript bestand met zijn eigen scope. Zodra jij export called op dat bestand en hem import in bijvoorbeeld jou index.js dan wordt de scope opgeheven tussen die 2.
+* File/Module scope
+  * File/Module scope gaat over files of modules. Een file of module is een apart javascript bestand met zijn eigen scope. Zodra jij export called op dat bestand en hem import in bijvoorbeeld jou index.js dan wordt de scope opgeheven tussen die 2.
 
 "Zien" betekent dus of een variabele een andere variabele kan zien als de scope bij elkaar hoort. Hierboven heb ik dus uitgelegd welke scopes welke scopes kunnen zien. Maar hier is voor de zekerheid nog een duidelijk voorbeeld met de 3 belangrijkste scopes.
 
