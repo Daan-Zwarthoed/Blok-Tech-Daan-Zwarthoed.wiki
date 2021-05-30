@@ -1,16 +1,15 @@
 ## Hoisting
 
 #### Wat is hoisting?
-Hoisting heeft te maken met een interresante behaviour van javascript. Wat javascript namelijk doet als het jou code leest is dat het eerst alle variabelen aangemaakt met `var` en functie's naar de bovenkant van jou code brengt. Dit is hoisting. Dit heeft een aantal gevolgen voor jou code:
+Hoisting heeft te maken met een interresante behaviour van javascript. Wat javascript namelijk doet als het jou code leest is dat het eerst alle variabelen aangemaakt met `var` en functie's naar de bovenkant van de [scope](https://github.com/Daan-Zwarthoed/Blok-Tech-Daan-Zwarthoed/wiki/Scope) brengt waar het in staat. Dit is hoisting. Dit heeft een aantal gevolgen voor jou code:
 
 ### Variable hoisting
-Het eerste is variabele hoisting. Variabele hoisting houd in dat als je een variabele aanroept met `var` hij al die variabelen naar de bovenkant van die scope brengt. Een voorbeeld hiervan is:
 ```
 console.log(naam); // undefined
 var naam = "Daan";
 ```
 
-Dit geeft undefined. Het ding is is dat de var naam al wel bestaat het heeft alleen nog gewoon geen value. De code leest dit als:
+Dit geeft undefined. Het ding is is dat de var naam al wel bestaat het heeft alleen nog gewoon geen value. Javascript leest dit als:
 ```
 var naam;
 console.log(naam); // undefined
@@ -19,7 +18,7 @@ naam = "Daan";
 Met let, const werkt dit niet zo, zij lezen het gewoon zoals het bovenste voorbeeld en worden dus niet gehoist. Dit is nog een reden waarom ik in mijn project let en const gebruik om te voorkomen dat ik per ongeluk iets hoist en er wel voor zorg dat ik gewoon eerst mijn variabele aanmaak voordat ik ze gebruik.
 
 ### Function hoisting
-Daarnaast worden functions ook gehoist op dezelfde manier als variabele. Bij variabele is het eigenlijk alleen maar nadelig dat het gehoist wordt maar bij functions is dit wel heel handig. Wij kunnen namelijk functions aanroepen voordat ze gedefined zijn wat in sommige projecten erg van pas kan komen.
+Functions worden gehoist op dezelfde manier als variabele. Bij variabele is het eigenlijk alleen maar nadelig dat het gehoist wordt maar bij functions is dit wel heel handig. Wij kunnen namelijk functions aanroepen voordat ze gedefined zijn wat in sommige projecten erg van pas kan komen.
 ```
 hoisted(); // "Deze functie is gehoist."
 
@@ -42,7 +41,7 @@ console.log(a); // 20
 console.log(b); // undefined
 ```
 
-A logt hier wel en b logt hier niet. De code maakt hier a aan als een global variabele terwijl b een local variabele is. a wordt dus gehoist.
+A logt hier wel en b logt hier niet. Javascript maakt hier a aan als een global variabele terwijl b een local variabele is. a wordt dus gehoist. Dit wordt alleen niet aangeraden aangezien het voor iemand anders die je code gebruikt extreem onduidelijk is, maar is wel iets waar je rekening mee moet houden.
 
 ### Bronnen
 
