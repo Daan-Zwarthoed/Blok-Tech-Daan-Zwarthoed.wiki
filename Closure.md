@@ -54,7 +54,7 @@ counter1.increment();
 console.log(counter1.value()); // 1.
 console.log(counter2.value()); // 0.
 ```
-Dit is een heel simpel voorbeeld, maar laat zien hoe dus 2 verschillende variabelen hebt die op basis van dezelfde functie werken.
+Dit is een heel simpel voorbeeld, maar laat zien hoe dus 2 verschillende variabelen hebt die op basis van dezelfde functie werken. De variabele privateCounter wordt hier dus ook 2 keer tegelijk gebruikt. Omdat het in feite in 2 verschillende local scopes staat. De local scope van counter 1 en de local scope van counter 2.
 
 ### Bronnen
 
