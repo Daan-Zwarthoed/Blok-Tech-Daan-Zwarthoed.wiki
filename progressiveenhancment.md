@@ -1,7 +1,8 @@
 ## Progressive enhancement
 Progressive enhancement is een goede manier om jou code op te bouwen. 
 Het eerste wat je doet als jij je site met progressive enhancment wilt bouwen is aan jezelf vragen. Wat moet de gebruiker minimaal kunnen doen op mijn site? <br>
-Die basis maak je dan mogelijk met alleen HTML. Daarna maak je dat mooi met CSS en meer advanced dingen maak je dan met client-side JS. (Als jouw site niet werkt zonder JS moet je dat dan aan het begin van de website weergeven.) <br>
+Die basis maak je dan mogelijk met alleen HTML. Daarna maak je dat mooi met CSS en meer advanced dingen maak je dan met client-side JS. (Als jouw site niet werkt zonder JS moet je dat dan aan het begin van de website weergeven.)
+
 Belangrijk om te realiseren is dat je alleen geen client-side javascript kan gebruiken. Met een [templating engine](https://medium.com/@BuildMySite1/javascript-templating-what-is-templating-7ff49d97db6b) en server-side javascript kan je veel dingen die je met client-side javascript kan doen ook nog steeds mogelijk maken. Aangezien het voor server-side javascript niet uitmaakt of de gebruiker geen javascript kan gebruiken. Het verschil tussen server en client-side javascript kan je [hier](https://www.bbc.co.uk/bitesize/guides/znkqn39/revision/3#:~:text=Client%2Dside%20and%20server%2Dside%20are%20sometimes%20referred%20to%20as,and%20source%20code%20is%20stored.) meer over lezen.
 
 ![Progressive enhancement cake ](https://cdn.shopify.com/s/files/1/0533/2089/files/partners_blog_progressive_enhancement_hero_e1db29d2-6a0e-4df9-8ed9-5888d27940e0.gif?v=1487161323)
