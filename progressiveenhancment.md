@@ -6,20 +6,21 @@ Progressive enhancement is een goede manier om jou code op te bouwen. Het houd i
 Een goede manier om progressive enhancement te zien is als een taart. De HTML (links) is alleen de cake. Het werkt wel maar mooi en handig is het niet. Dan is er CSS (midden) dit maakt het mooier, makkelijker en zorgt dat alles er leuker uit ziet. Dan als laatste JS (rechts) dit zijn de meest advanced dingen. De finishing touches om het echt mooi te krijgen.
 
 ### Waarom progressive enhancement?
-Waarom zou je dan je app bruikbaar moeten maken voor alleen maar HTML? Dit doe je voor 2 doelgroepen. Mensen met oude browsers die geen javascript supporten en mensen die hun javascript uit hebben staan. Sommige mensen zetten namelijk hun javascript uit voor veiligheid, minder advertentie's en minder RAM gebruik. (lees [hier](https://nl.phhsnews.com/what-is-noscript-and-should-you-use-it-to-disable-javascript2574#:~:text=Sommige%20websites%20bieden%20zelfs%20geen,oude%20versie%20van%20de%20pagina.) meer)
+Waarom zou je dan je app bruikbaar moeten maken voor alleen maar HTML? Dit doe je voor 2 doelgroepen. De eerste zijn mensen met oude browsers die geen javascript of css supporten. Daarnaast heb je nog sommige mensen die hun javascript uit zetten voor veiligheid, minder advertentie's en minder RAM gebruik (lees [hier](https://nl.phhsnews.com/what-is-noscript-and-should-you-use-it-to-disable-javascript2574#:~:text=Sommige%20websites%20bieden%20zelfs%20geen,oude%20versie%20van%20de%20pagina.) meer).
 
 ### Progressive enhancement in mijn project
 ![Progressive enhancement in mijn project](https://docs.google.com/drawings/d/e/2PACX-1vQ8anh5_kh6wy3OdXYyGY6dT24U5fpa5uutSpMOLvhZr4P8utUOK6baokp2Ir6RX3vcyr1tZMcgrGBh/pub?w=1552&h=924)
 
 #### Alleen HTML (Links)
-Je kan het belangrijkste in de site doen. Het ziet er alleen heel lelijk uit. 
+Bij mij was het belangrijkste dat ik in mijn site moest kunnnen doen het filteren van gebruikers. Dit kan je dus ook doen. Het ziet er heel lelijk uit en het werkt niet fijn, maar het is wel mogelijk om het zonder css en javascript te doen.
 
 #### HTML en CSS (Midden)
-Dit is gewoon de site. De CSS maakt het mooier en overzichtelijker wat er van je verwacht wordt.
+Het belangrijkste van je site kan je nog steeds doen. CSS helpt hier alleen met de site er mooier uit laten zien, het meer gestructureerd maken en duidelijk maken wat van je verwacht wordt.
 
 #### Met JS (Rechts)
-Javascript doet maar 1 dingen in mijn site:<br>
-Het zorgt er alleen maar voor dat de nog geen filter fixed maakt aan de onderkant van de pagina als je scrolled en je geen filters hebt. Dit is niet verplicht, maar helpt de gebruiker eraan te herinneren om wel filters in te stellen aangezien dat het zoeken stukken makkelijker maakt.
+Client-side javascript doet op mijn side maar een ding: <br>
+Het zorgt er alleen maar voor dat de nog geen filter fixed maakt aan de onderkant van de pagina als je scrolled en je geen filters hebt. Dit is niet verplicht, maar helpt de gebruiker eraan te herinneren om wel filters in te stellen aangezien dat het zoeken stukken makkelijker maakt.<br>
+Dit is dus alleen maar de icing on the cake van mijn site.
 
 ### Bronnen
 
