@@ -1,7 +1,6 @@
 ## Scope
 ### Wat is scope?
 Scope is een erg belangrijk principe in javascript. In kort betekent scope de variabelen die een andere variabele/functie/object kan "zien" en daardoor veranderen. Wat bedoel ik dan met "zien"? Om dat uit te leggen moet ik eerst uitleggen welke scopes er zijn:<br>
-Welke scopes zijn er dan?
 * Global scope
   * Dit is de grootste scope. Je zet iets in de global scope door de variabele aan te maken op de base level van je javascript. Als een variabele in de global scope staat kan alles het zien.
 * Local scope (function scope)
