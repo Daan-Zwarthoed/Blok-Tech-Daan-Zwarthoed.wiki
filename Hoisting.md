@@ -15,7 +15,12 @@ var naam;
 console.log(naam); // undefined
 naam = "Daan";
 ```
-Met let, const werkt dit niet zo, zij lezen het gewoon zoals het bovenste voorbeeld en worden dus niet gehoist. Dit is nog een reden waarom ik in mijn project let en const gebruik om te voorkomen dat ik per ongeluk iets hoist en er wel voor zorg dat ik gewoon eerst mijn variabele aanmaak voordat ik ze gebruik.
+Met let, const werkt dit niet zo. Als je let/const gebruikt krijg je dit:
+```
+console.log(naam); // ReferenceError: Cannot access 'naam' before initialization
+let naam = "Daan";
+```
+Dit is nog een reden waarom ik in mijn project let en const gebruik om te voorkomen dat ik per ongeluk iets hoist en er wel voor zorg dat ik gewoon eerst mijn variabele aanmaak voordat ik ze gebruik.
 
 ### Function hoisting
 Functions worden gehoist op dezelfde manier als variabele. Bij variabele is het eigenlijk alleen maar nadelig dat het gehoist wordt maar bij functions is dit wel heel handig. Wij kunnen namelijk functions aanroepen voordat ze gedefined zijn wat in sommige projecten erg van pas kan komen.
